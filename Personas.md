@@ -1,4 +1,4 @@
-> Generated from docs/personas.md at b479802. Edit the repository file, not the wiki.
+> Generated from docs/personas.md at 2d38310. Edit the repository file, not the wiki.
 
 # Personas
 
@@ -134,8 +134,8 @@ Use `tools:` for an allow-list (the reviewers) or `disallowedTools:` to remove o
 The `description` is what the lead reads when choosing a persona, so say what the persona is for and what it refuses.
 
 The four files, with the maintainer's private details removed, are in `examples/personas/`:
-[implementer](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/b4798024dd7ce7fab6ae439cf25b279bde08420d/examples/personas/implementer.md), [reviewer](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/b4798024dd7ce7fab6ae439cf25b279bde08420d/examples/personas/reviewer.md),
-[adversarial-reviewer](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/b4798024dd7ce7fab6ae439cf25b279bde08420d/examples/personas/adversarial-reviewer.md) and
-[transcriber](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/b4798024dd7ce7fab6ae439cf25b279bde08420d/examples/personas/transcriber.md). Adjust three things before using them: the commit trailer (it names the
+[implementer](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/2d383100cc0fa0716a70cc9158ad1113c30f08a3/examples/personas/implementer.md), [reviewer](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/2d383100cc0fa0716a70cc9158ad1113c30f08a3/examples/personas/reviewer.md),
+[adversarial-reviewer](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/2d383100cc0fa0716a70cc9158ad1113c30f08a3/examples/personas/adversarial-reviewer.md) and
+[transcriber](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/2d383100cc0fa0716a70cc9158ad1113c30f08a3/examples/personas/transcriber.md). Adjust three things before using them: the commit trailer (it names the
 model that did the work, and the transcriber's differs from the others), the gate command, and the model per persona to
 match your plan's headroom. The numbers that drive routing are one maintainer's measurements; replace them in `agents.yaml`.

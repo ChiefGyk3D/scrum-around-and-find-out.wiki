@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at b479802. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at 2d38310. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -30,7 +30,7 @@ Its only network requests are the two it cannot avoid, both made with your own l
 | Agent | Source | Gives |
 |---|---|---|
 | Codex | `~/.codex/sessions/**/*.jsonl`, the `token_count` rows | `plan_type`, the 5-hour window (`primary`) and the weekly one (`secondary`) as percent used with `resets_at`, and per-session token totals |
-| Claude Code | `~/.claude/projects/**/*.jsonl`, subagent transcripts included | Messages and tokens per model family (Opus, Sonnet, Haiku), de-duplicated by message id |
+| Claude Code | `~/.claude/projects/**/*.jsonl`, subagent transcripts included | Messages and tokens per model family (Opus, Sonnet, Haiku, and "other" for any other model), de-duplicated by message id; only the four token counters are read, so new fields in the usage object are ignored |
 | Copilot | `gh agent-task list`; optionally the billing endpoint | Sessions this month; exact premium requests only if the token may read billing |
 | Ollama | `GET /api/tags`, `GET /api/ps` | Reachable or not, installed models, loaded models |
 
@@ -106,7 +106,7 @@ passing one included), `findings` by severity (`critical`, `important`, `minor`,
 known, and a one-line `note`. `safo outcome add` appends one after checking it. `safo usage --report` summarises a month per
 agent: tasks, how many needed fixes, review rounds, findings, tokens. [Lessons](Lessons) cite it.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/b4798024dd7ce7fab6ae439cf25b279bde08420d/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/2d383100cc0fa0716a70cc9158ad1113c30f08a3/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 
