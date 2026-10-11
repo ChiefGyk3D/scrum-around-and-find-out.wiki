@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at a4add7f. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at 6badf5e. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -107,7 +107,9 @@ known, and a one-line `note`. Two optional fields make agents comparable on cost
 model of the run (for example `claude-sonnet-5-5` or `gpt-5.4`; letters, digits and `. _ -`, at most 64), and
 `credits_used`, the whole number of credits or premium requests the run consumed (0 to 10^12). Leave either out, or use
 null, when it is not known: records without a model or credits stay valid, and the seed file has none. They are written
-only when set, so an older line is unchanged. Any other key is refused.
+only when set, so an older line is unchanged. Any other key is refused, and so is a key repeated in any object of a
+line (JSON would silently keep the last one); the error names the key and the line. A session or state file read by the
+meters and hooks with a repeated key is treated like any other malformed line: skipped, not guessed at.
 
 `safo outcome add` appends one after checking it; add `--model gpt-5.4 --credits-used 12` for the two optional fields.
 `safo usage --report` summarises a month per agent: tasks, how many needed fixes, review rounds, findings, tokens. It then
@@ -117,7 +119,7 @@ model are grouped as `unknown`, sorted by agent and then model. The credit avera
 and show `unknown` when there are none, so a missing figure is never read as zero. `--json` carries the same table under
 `models`. [Lessons](Lessons) cite it.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/a4add7f042b78d85d8fb115245629e03e3f233ac/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/6badf5e236aacd89e2003fc4bf5906cfdffb9f97/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 
