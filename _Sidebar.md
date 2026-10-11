@@ -13,5 +13,6 @@
 - [board.yaml reference](Board-yaml)
 - [agents-status](Agents-status)
 - [Lessons](Lessons)
+- [What the first month measured](Measurements)
 - [Adoption](Adoption)
 - [Privacy check](Privacy)

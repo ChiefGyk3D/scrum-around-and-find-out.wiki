@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 6badf5e. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 4cd9439. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -19,6 +19,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Board](Board) and the [board.yaml reference](Board-yaml): the project as code.
 - [agents-status](Agents-status): one read-only view of what every agent is doing.
 - [Lessons](Lessons): what went wrong, the evidence, and the rule the code enforces now.
+- [Measurements](Measurements): what the first month measured, dated and aggregated, and what is not measured yet.
 - [Adoption](Adoption): create an App, write a `board.yaml`, run it.
 - [Privacy check](Privacy): what the public files are scanned for, and how to add your own private terms safely.
 
