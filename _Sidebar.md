@@ -3,6 +3,7 @@
 - [Roles](Roles)
 - [Routing](Routing)
 - [Personas](Personas)
+- [Agent profiles](Profiles)
 - [Usage, routing and outcomes](Usage)
 - [safo hooks](Hooks)
 - [Handoff](Handoff)
