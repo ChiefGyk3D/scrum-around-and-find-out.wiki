@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at 504b2b1. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at b479802. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -106,7 +106,7 @@ passing one included), `findings` by severity (`critical`, `important`, `minor`,
 known, and a one-line `note`. `safo outcome add` appends one after checking it. `safo usage --report` summarises a month per
 agent: tasks, how many needed fixes, review rounds, findings, tokens. [Lessons](Lessons) cite it.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/504b2b140762419aeff052a6cf974c3599816dd1/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/b4798024dd7ce7fab6ae439cf25b279bde08420d/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 

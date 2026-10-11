@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 504b2b1. Edit the repository file, not the wiki.
+> Generated from docs/home.md at b479802. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -9,6 +9,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 
 - [Why](Why): the problem, and the idea that the board is the one place work is visible.
 - [Roles](Roles) and [Routing](Routing): who does what, and which agent a task goes to (routing is generated from `agents.yaml`).
+- [Personas](Personas): the four subagent job descriptions (implementer, reviewer, adversarial reviewer, transcriber), the domain packs, and how to adopt them.
 - [Usage, routing and outcomes](Usage): measure what each agent has left, get a recommendation, and keep a log of how it went.
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
 - [Handoff](Handoff): how work moves from a card to a merged pull request without losing the thread.

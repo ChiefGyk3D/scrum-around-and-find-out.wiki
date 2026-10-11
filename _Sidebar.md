@@ -2,6 +2,7 @@
 - [Why](Why)
 - [Roles](Roles)
 - [Routing](Routing)
+- [Personas](Personas)
 - [Usage, routing and outcomes](Usage)
 - [safo hooks](Hooks)
 - [Handoff](Handoff)
