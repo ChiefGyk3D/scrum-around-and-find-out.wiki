@@ -1,4 +1,4 @@
-> Generated from docs/privacy.md at 4fa78cb. Edit the repository file, not the wiki.
+> Generated from docs/privacy.md at a4add7f. Edit the repository file, not the wiki.
 
 # Privacy check
 
