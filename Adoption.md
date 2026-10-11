@@ -1,4 +1,4 @@
-> Generated from docs/adoption.md at ca2bc31. Edit the repository file, not the wiki.
+> Generated from docs/adoption.md at a957dd2. Edit the repository file, not the wiki.
 
 # Adoption
 
@@ -21,7 +21,7 @@ A repository the App is not installed on answers NOT_FOUND to the App's token. `
 
 ## 2. Write `board.yaml`
 
-Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/ca2bc31bb5bf32e56ac1694b375be08848049d3f/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
+Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/a957dd236381de12b07e1ac1e1da71eed982e534/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
 `project.number` out to have `bootstrap` create the project.
 
 ## 3. Bootstrap, then audit
@@ -88,7 +88,7 @@ variables. It cannot defend against a step that already runs as the same user in
 change the venv after it is created or read the environment of the steps that hold the key. Keep the job that holds the
 App key free of anything you do not trust. The Action accepts only the modes that talk to the board (`validate`,
 `bootstrap`, `audit`, `sync`, `reconcile`, `status`; its preflight also lets `agents-status` through, which has nothing
-to read on a runner). The local modes (`usage`, `route`, `outcome`, `local`, `hooks`) are not allowed in the Action. See
+to read on a runner). The local modes (`usage`, `route`, `outcome`, `local`, `hooks`, `profiles`) are not allowed in the Action. See
 [Limits](Limits) for the rest of what is accepted.
 
 If your repositories already call the shared workflows in
