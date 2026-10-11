@@ -1,4 +1,4 @@
-> Generated from docs/roles.md at 4cd9439. Edit the repository file, not the wiki.
+> Generated from docs/roles.md at 607176c. Edit the repository file, not the wiki.
 
 # Roles
 
@@ -20,4 +20,4 @@
 - **Every card carries an Agent.** An unassigned card is unowned work; `agents-status` shows it as `unassigned`.
 - **The maintainer merges.** Agents open pull requests and report; a person decides. That is the one gate that never moves.
 
-See [Personas](Personas) for how each Claude subagent role is configured: its model, tool limits and hard rules.
+See [Personas](Personas) for the Claude subagent roles, which are defined in the Department of Internal Arguments, not here.
