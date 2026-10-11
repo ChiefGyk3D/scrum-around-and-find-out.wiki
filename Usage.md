@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at 2d38310. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at 4fa78cb. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -103,10 +103,21 @@ checked, never its verdicts.
 
 One JSON line per finished task: `date`, `card` (a GitHub URL or null), `agent`, `shape`, `review_rounds` (review passes, the
 passing one included), `findings` by severity (`critical`, `important`, `minor`, `unrated`), `tokens` and `requests` when
-known, and a one-line `note`. `safo outcome add` appends one after checking it. `safo usage --report` summarises a month per
-agent: tasks, how many needed fixes, review rounds, findings, tokens. [Lessons](Lessons) cite it.
+known, and a one-line `note`. Two optional fields make agents comparable on cost against rework: `model`, the underlying
+model of the run (for example `claude-sonnet-5-5` or `gpt-5.4`; letters, digits and `. _ -`, at most 64), and
+`credits_used`, the whole number of credits or premium requests the run consumed (0 to 10^12). Leave either out, or use
+null, when it is not known: records without a model or credits stay valid, and the seed file has none. They are written
+only when set, so an older line is unchanged. Any other key is refused.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/2d383100cc0fa0716a70cc9158ad1113c30f08a3/examples/outcomes-2026-10.jsonl), is one measured day.
+`safo outcome add` appends one after checking it; add `--model gpt-5.4 --credits-used 12` for the two optional fields.
+`safo usage --report` summarises a month per agent: tasks, how many needed fixes, review rounds, findings, tokens. It then
+adds a table per agent and model: runs, review rounds per run, the share of runs that needed fixes, findings by severity,
+credits used in total, and credits per run, per run that needed no fixes and per run that needed fixes. Rows without a
+model are grouped as `unknown`, sorted by agent and then model. The credit averages count only runs with credits recorded
+and show `unknown` when there are none, so a missing figure is never read as zero. `--json` carries the same table under
+`models`. [Lessons](Lessons) cite it.
+
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/4fa78cb4982a258d96ceb110c0d8989945298d66/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 
