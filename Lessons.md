@@ -1,35 +1,12 @@
-> Hand-written for the pre-release. v0.1.0 will generate or extend this page.
+> Generated from docs/lessons.md at 504b2b1. Edit the repository file, not the wiki.
 
-# Lessons learned
+# Lessons
 
-Each entry says what happened, the evidence, and the rule now. Dates are when it was learned. Add one whenever something costs more than ten minutes to find out.
+Each entry: what happened, the evidence, and the rule the code or the playbook holds now. Dates are when it was learned.
+Add one whenever something costs more than ten minutes to find out. An entry marked **test** has a test that fails if
+the rule is broken.
 
-**Read the Enforcement lines.** The rules are written as the design states them. SAFO is pre-release, so many are not yet enforced by shipped code: each entry says what exists today (merged on `main`, built on branch `build/group2`, or planned). See the [Roadmap](Roadmap).
-
-## 2026-10-08 (building and documenting SAFO)
-
-### The plan's own code carried the security bugs
-
-- **What happened.** The GraphQL client (T2) was transcribed from the plan by Haiku, exactly as asked.
-- **Evidence.** A Sonnet review found it followed redirects and sent the token to the redirect host. Codex then found three paths that replayed a mutation after an ambiguous failure, over four adversarial rounds. The client needed four fix rounds. The validator (T3) needed two: it accepted duplicate keys, crashed on deep nesting, and had 14 validations that survived deleting the check.
-- **Rule now.** Byte-exact transcription is not a review. The plan is part of what is reviewed, and security-sensitive tasks get a Sonnet review and a Codex adversarial pass. See [The-review-loop](The-review-loop).
-- **Enforcement.** Fixed on branch `build/group2`: the client refuses redirects and never replays a mutation whose outcome is unknown.
-
-### A first draft from the local model needs a fact-check, every time
-
-- **What happened.** The first draft of each page of this wiki was written by a 12B local model from excerpts of the project's sources, then checked line by line.
-- **Evidence.** The drafts were mostly paraphrase or copy, and every page except Home still had at least one error that would have shipped: a status the sources do not support, an invented rationale, a section filed under the wrong heading, a private tool name, and (on this page) a column of "test" markers claiming tests for code that does not exist yet.
-- **Rule now.** The model writes the skeleton; a person or a paid model checks every count, status and date against the source before it is published. Never let the model state a status. See [Local-LLM](Local-LLM).
-- **Enforcement.** Process only. The privacy test that will scan the docs is planned.
-
-### A plan's test counts are targets, not results
-
-- **What happened.** The plan quotes totals such as 513 passed.
-- **Evidence.** Those were written before the tasks were built. The last real gate on the build branch is 160 passed after T3.
-- **Rule now.** Quote counts only from a run, with the commit. The [Roadmap](Roadmap) says which numbers are targets.
-- **Enforcement.** Process only.
-
-## 2026-10-05 to 2026-10-07 (the first week of running a board with agents)
+## 2026-10-05..07 (the first week of running a board with agents)
 
 ### Editing a field's options through the API wipes the values
 
@@ -37,8 +14,7 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
   option with a new id.
 - **Evidence.** Every item's value for that field was gone afterwards, because the stored value is the old option id.
 - **Rule now.** `safo` never sends `updateProjectV2Field`. `bootstrap` creates a field that is missing, with its options,
-  and for an existing field that lacks an option it prints the UI step that adds one safely.
-- **Enforcement.** The GraphQL client built on branch `build/group2` refuses any document containing `updateProjectV2Field`. `bootstrap` is planned.
+  and for an existing field that lacks an option it prints the UI step that adds one safely. **test**
 
 ### `gh api --paginate` needs `$endCursor`
 
@@ -46,8 +22,7 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
 - **Evidence.** `gh api --paginate` finds the next page only if the query declares a variable named `$endCursor` and uses it
   in `after:`.
 - **Rule now.** Every connection of 50 or more declares `$endCursor: String`, uses `after: $endCursor` and selects
-  `pageInfo { hasNextPage endCursor }`; the client follows the cursor and stops if GitHub repeats one.
-- **Enforcement.** The client built on `build/group2` follows `$endCursor` and stops on a repeated cursor. The check that every query document declares it is planned.
+  `pageInfo { hasNextPage endCursor }`; the client follows the cursor and stops if GitHub repeats one. **test**
 
 ### Roadmap date fields and view grouping are UI-only
 
@@ -59,15 +34,13 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
 
 - **What happened.** A view created with a filter in the input was rejected.
 - **Evidence.** The input type has no `filter`.
-- **Rule now.** A view is created with its layout, then `updateProjectV2View(viewId, filter)` sets the filter.
-- **Enforcement.** Planned (`bootstrap`).
+- **Rule now.** A view is created with its layout, then `updateProjectV2View(viewId, filter)` sets the filter. **test**
 
 ### An organization project cannot be linked to a personal repository
 
 - **What happened.** A personal-account repository could not be linked to an organization project.
 - **Evidence.** The link is refused across owners; adding the repository's issues by node id still works.
-- **Rule now.** `repositories` may list a repository of any owner; `reconcile` covers it without linking.
-- **Enforcement.** Planned (`reconcile`).
+- **Rule now.** `repositories` may list a repository of any owner; `reconcile` covers it without linking. **test**
 
 ### Fresh items lag in listings, so discover and verify identities before writing
 
@@ -75,8 +48,7 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
 - **Evidence.** `addProjectV2ItemById` returns the item's node id at once; the listing catches up later; the project's
   `items.totalCount` is current.
 - **Rule now.** Discover the content's project item before adding, preserve its nonblank fields, and verify the returned item id through the content connection. `items.totalCount` is supporting evidence, never proof of an individual add. Do not rely on a
-  listing. A run that follows another before the listing catches up still verifies.
-- **Enforcement.** Planned (`reconcile` and `sync`).
+  listing. A run that follows another before the listing catches up still verifies. **test**
 
 ### Pull-request events cannot reach a secret store whose identity does not cover them
 
@@ -90,14 +62,13 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
 
 - **What happened.** `agents-status` through the Codex companion showed nothing for jobs that were running.
 - **Evidence.** The companion records only jobs started with `--background`; Codex's own session files record every one.
-- **Rule now.** Read `~/.codex/sessions/**/*.jsonl`, whose `token_count` rows carry `rate_limits`.
-- **Enforcement.** Planned (`safo usage` meters).
+- **Rule now.** Read `~/.codex/sessions/**/*.jsonl`, whose `token_count` rows carry `rate_limits`. **test**
 
 ### The first measured Codex Plus usage
 
 - **What happened.** Six research and plan jobs ran in one sitting.
 - **Evidence.** They used 29% of the 5-hour window and 10% of the weekly one (Plus plan, 2026-10-07).
-- **Rule now.** Plan a batch from a measured cost, and replace this number with your own. See [Routing-and-limits](Routing-and-limits).
+- **Rule now.** Plan a batch from a measured cost, and replace this number with your own. See [Limits](Limits).
 
 ### Codex cannot resume a thread across git worktrees
 
@@ -110,7 +81,7 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
 
 - **What happened.** "No checks reported" on a pull request, and closing and reopening did nothing (GYST issue 114).
 - **Evidence.** A conflicting pull request has no merge ref, so no `pull_request` run starts.
-- **Rule now.** When no checks are reported, read `mergeable` first. See [The-agent-team](The-agent-team).
+- **Rule now.** When no checks are reported, read `mergeable` first. See [Handoff](Handoff).
 
 ### REST cannot clear a bypass-force-push list
 
@@ -119,8 +90,7 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
 - **Evidence.** The rule had `allowsForcePushes: false` but a `bypassForcePushAllowances` entry; the REST field folds the
   bypass list in, so REST cannot clear it.
 - **Rule now.** Clear it over GraphQL: `updateBranchProtectionRule(allowsForcePushes: false, bypassForcePushActorIds: [])`.
-  `scripts/apply-baseline.sh` reads the rule back over GraphQL and fails if force pushes are still possible.
-- **Enforcement.** `scripts/apply-baseline.sh`, merged on `main`, reads the rule back over GraphQL and refuses if force pushes are still possible.
+  `scripts/apply-baseline.sh` reads the rule back over GraphQL and fails if force pushes are still possible. **test**
 
 ### Read a file at another ref with `git show`, not `git checkout`
 
@@ -168,8 +138,7 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
 - **What happened.** A GPU shared with other services keeps its models resident.
 - **Evidence.** Requesting any other model loads it and evicts one of them.
 - **Rule now.** An endpoint lists the only models `safo` may ask for and its protected models; `agents.yaml` refuses to load if
-  an allowed model is not protected, and `route` and `local run` never send a request that would load another.
-- **Enforcement.** Planned.
+  an allowed model is not protected, and `route` and `local run` never send a request that would load another. **test**
 
 ### Any num_ctx other than the loaded one reloads the model (2026-10-07 evening)
 
@@ -179,8 +148,7 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
 - **Evidence.** A client that sent 65536 to the model loaded at 131072 made Ollama reload it. The old rule, "8192 or less",
   allowed any smaller value, and every value other than the loaded one does this.
 - **Rule now.** Send exactly the `num_ctx` a resident model is loaded with (`loaded_num_ctx` in `agents.yaml`). Any other
-  value, smaller included, is refused before a request is sent.
-- **Enforcement.** Planned.
+  value, smaller included, is refused before a request is sent. **test**
 
 ### Ollama's Vulkan backend ignores CUDA_VISIBLE_DEVICES (2026-10-07 evening)
 
@@ -197,8 +165,7 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
 - **Evidence.** The safety model stayed fully on the GPU and was not evicted. The embedding model sat partly on the GPU and
   partly on the CPU, with about 1.1 GB of VRAM left.
 - **Rule now.** The embedding model is listed as on demand, with a short `keep_alive` and its own `num_ctx`. An embedding
-  request never carries the safety model's `num_ctx`, and the safety model stays protected and is never routed to.
-- **Enforcement.** Planned.
+  request never carries the safety model's `num_ctx`, and the safety model stays protected and is never routed to. **test**
 
 ### A local model's triage is a draft (2026-10-07 evening)
 
@@ -231,6 +198,17 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
   failed every run at startup.
 - **Rule now.** Spend the credits on small single-repo pull requests, and keep the review gate on every Copilot pull request.
 
+### Code does the grouping and the counting; the model writes prose (2026-10-07)
+
+- **What happened.** `safo status --post` had to decide who builds a status update that is posted under the maintainer's name:
+  the code or the local model.
+- **Evidence.** The same day's triage by the 12B model misspelled repository names in ids, gave one CVE two priorities in two
+  repositories and asserted verdicts it could not verify. A model that does that to ids and priorities will do it to groups
+  and counts.
+- **Rule now.** Code groups and counts the cards from the board's own fields. The model sees only four counts, never a card
+  title, and may append only one exact approved prose clause. Code renders the count sentence from the computed mapping.
+  **test**
+
 ### The routing order is local first, Opus last (2026-10-07 evening)
 
 - **What happened.** The measured results above were put in one order.
@@ -238,20 +216,4 @@ Each entry says what happened, the evidence, and the rule now. Dates are when it
   expensive review (Codex) found what the cheaper one missed on risky code only.
 - **Rule now.** Local LLM for text-in/text-out work, Haiku or Copilot for mechanical code from a complete spec, Sonnet for code
   from prose, every task review and ops runbooks, Sonnet plus Codex for security-sensitive code, and the lead and the
-  maintainer for decisions, with Opus only with the maintainer's OK. It is in `agents.yaml` and [Routing-and-limits](Routing-and-limits).
-
-## 2026-10-07 (local models, measured)
-
-### Summaries of structured data get facts misfiled
-
-- **What happened.** The 12B model was asked to summarise a board list.
-- **Evidence.** It put two Done items under "In progress" and "Waiting on the maintainer", ignored a word limit on long input, missed the headline feature in release notes and misnamed workflow files.
-- **Rule now.** Do grouping, counting and status in code; give the model only prose to write over a correct structure.
-- **Enforcement.** Process; `safo local run` is planned. See [Local-LLM](Local-LLM).
-
-### "Use it for drafts" was skipped as optional
-
-- **What happened.** Agents were told to use the local model for drafts and it was skipped as optional. By late afternoon the small model had logged one call for the day.
-- **Evidence.** The wrapper's call log (a stats command prints it).
-- **Rule now.** A brief names the exact step that goes through the local model, for example "draft the pull request body locally and keep the draft".
-- **Enforcement.** Process.
+  maintainer for decisions, with Opus only with the maintainer's OK. It is in `agents.yaml` and [Routing](Routing).
