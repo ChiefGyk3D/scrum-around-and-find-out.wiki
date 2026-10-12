@@ -1,4 +1,4 @@
-> Generated from docs/personas.md at 1bf41de. Edit the repository file, not the wiki.
+> Generated from docs/personas.md at df1dbe1. Edit the repository file, not the wiki.
 
 # Personas
 
@@ -147,5 +147,8 @@ persona, change it in DoIA and not in the installed copy.
 Before relying on a persona in a host other than Claude Code, run DoIA's `evals/behavioral-evals.md` by hand in that
 client. DoIA says it has no Copilot, ChatGPT or local-model runs, and that the Copilot tool names its generator writes are
 unverified.
+
+A persona says what job an agent does; a profile says how to brief a given model. The persona file a profile names is
+an input of the generated instruction files: see [Agent profiles](Profiles).
 
 Next to this page, [Adoption](Adoption) covers the rest of the baseline and [Hooks](Hooks) the routing guard.

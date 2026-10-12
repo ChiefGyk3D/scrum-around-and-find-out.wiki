@@ -1,10 +1,11 @@
-> Generated from docs/routing.md at 1bf41de. Edit the repository file, not the wiki.
+> Generated from docs/routing.md at df1dbe1. Edit the repository file, not the wiki.
 
 # Routing
 
 > Generated from `agents.yaml` by `scripts/gen_routing.py`. Do not edit this page: edit `agents.yaml` and run
 > `python scripts/gen_routing.py --write`. `safo route <shape>` applies these rules to the live headroom
-> that `safo usage` measures; see [Usage](Usage).
+> that `safo usage` measures; see [Usage](Usage). How to brief each agent is in
+> [Agent profiles](Profiles).
 
 ## Task shapes
 
