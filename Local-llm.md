@@ -1,4 +1,4 @@
-> Generated from docs/local-llm.md at df1dbe1. Edit the repository file, not the wiki.
+> Generated from docs/local-llm.md at f438d43. Edit the repository file, not the wiki.
 
 # Local LLM
 
@@ -6,6 +6,8 @@ A local model costs nothing per call, so it is the cheapest agent in the mix. `s
 the dispatch guard are built; this page is the reasoning behind them and the failure modes that shaped them. The
 measurements were taken on one home Ollama server with two GPUs on 2026-10-07 and are the maintainer's, not general
 results. The commands are in [Usage](Usage) and the rules in [Routing](Routing).
+
+The Claude Code plugin for Ollama is covered on [Claude Code plugins](Plugins).
 
 ## Why have one
 

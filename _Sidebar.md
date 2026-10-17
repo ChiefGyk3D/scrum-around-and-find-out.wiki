@@ -8,6 +8,7 @@
 - [safo hooks](Hooks)
 - [Handoff](Handoff)
 - [The review loop](Review-loop)
+- [Claude Code plugins](Plugins)
 - [Local LLM](Local-llm)
 - [Limits](Limits)
 - [The board](Board)

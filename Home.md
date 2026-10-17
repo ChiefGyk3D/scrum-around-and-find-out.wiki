@@ -1,4 +1,4 @@
-> Generated from docs/home.md at df1dbe1. Edit the repository file, not the wiki.
+> Generated from docs/home.md at f438d43. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -15,6 +15,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
 - [Handoff](Handoff): how work moves from a card to a merged pull request without losing the thread.
 - [The review loop](Review-loop): the implement, review, fix and adversarial cycle, with what the build showed.
+- [Claude Code plugins](Plugins): set up the Codex and Ollama plugins, and where each one fits.
 - [Local LLM](Local-llm): what a local model is good and bad at, and the guard that keeps it from evicting a resident model.
 - [Limits](Limits): reading each tool's real usage and deciding when to switch.
 - [Board](Board) and the [board.yaml reference](Board-yaml): the project as code.

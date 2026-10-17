@@ -1,4 +1,4 @@
-> Generated from docs/adoption.md at df1dbe1. Edit the repository file, not the wiki.
+> Generated from docs/adoption.md at f438d43. Edit the repository file, not the wiki.
 
 # Adoption
 
@@ -21,7 +21,7 @@ A repository the App is not installed on answers NOT_FOUND to the App's token. `
 
 ## 2. Write `board.yaml`
 
-Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/df1dbe15fb4e94177d9e08ec84c4c32f68226663/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
+Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/f438d43e9d7147849c04269ec44e8834a2c67aad/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
 `project.number` out to have `bootstrap` create the project.
 
 ## 3. Bootstrap, then audit
@@ -75,6 +75,11 @@ jobs:
 Pin by commit with the version in a comment; Dependabot moves both. Pull requests reach the board through the weekly
 `reconcile`. To react to pull-request events as well, use `pull_request_target` and read the trust boundary below first:
 the board-less inputs (`project-url` and the status inputs, no `board-file`) exist for that job, which needs no checkout.
+
+## 5. Optional: the agent plugins
+
+To hand work to Codex or a local Ollama model from inside Claude Code, add the two plugins. The steps, including pointing
+the Ollama plugin at your server, are on [Claude Code plugins](Plugins). Nothing in the Action needs them.
 
 ## The trust boundary
 
