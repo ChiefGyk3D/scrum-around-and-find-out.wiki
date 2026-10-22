@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at 5a6d70d. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at 722363d. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -119,7 +119,7 @@ model are grouped as `unknown`, sorted by agent and then model. The credit avera
 and show `unknown` when there are none, so a missing figure is never read as zero. `--json` carries the same table under
 `models`. [Lessons](Lessons) cite it.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/5a6d70dce8ca3567e388c0986e1d13dd9262e348/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/722363dae8c2373fb458cb88d04c59dda570354a/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 
