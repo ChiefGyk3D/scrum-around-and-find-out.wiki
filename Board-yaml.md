@@ -1,4 +1,4 @@
-> Generated from docs/board-yaml.md at 722363d. Edit the repository file, not the wiki.
+> Generated from docs/board-yaml.md at 73329b0. Edit the repository file, not the wiki.
 
 # board.yaml reference
 
@@ -6,7 +6,7 @@
 `safo` validates it before it makes any request, and every error names the offending key, for example
 `board.yaml: fields[0].options[2].color: 'TEAL' is not one of GRAY, BLUE, GREEN, YELLOW, ORANGE, RED, PINK, PURPLE`.
 The file is loaded with a custom YAML loader that refuses hostile inputs. A complete worked file is
-[examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/722363dae8c2373fb458cb88d04c59dda570354a/examples/renegade-penguin.yaml).
+[examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/73329b03aa699d7f9a584c402213d2adddaeac02/examples/renegade-penguin.yaml).
 
 Quote any option name YAML might read as something else. `No`, `yes`, `on`, `off` become booleans and `1.0`
 becomes a number; `safo` refuses them with the key path rather than guessing.
@@ -82,6 +82,7 @@ filter is set in a second call. An existing view with another layout is refused;
 | `done_date_field` | empty (off) | The date field set to the close date; cleared when an issue is reopened |
 | `new_item_defaults` | none | `{field: option}` pairs filled only when blank on any managed card, so a later run repairs partial initialization; nonblank manual values are preserved. A default never writes the status, Area or Done-date field: those follow their own rules |
 | `add_closed_days` | `0` | `reconcile` also adds items closed or merged within this many days, as Done |
+| `tracking` | see below | The [no-hidden-work](No-hidden-work) checks: `kind_field` (`Kind`), `epic_field` (`Epic`), `effort_field` (`Effort`), and `exempt_repos` (`owner/name` list whose pull requests need no linked issue). A field name that is empty, or not in `fields`, turns that check off and the audit says "not configured" |
 
 Every status name must be an option of the status field; `safo` checks that against `fields` when it loads the file and
 against the live project before it changes anything.

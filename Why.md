@@ -1,6 +1,9 @@
-> Generated from docs/why.md at 722363d. Edit the repository file, not the wiki.
+> Generated from docs/why.md at 73329b0. Edit the repository file, not the wiki.
 
 # Why
+
+**The hard rule: no hidden work.** Every task, human or agent, has an issue and a board card before work starts, and every
+pull request links its issue. See [No hidden work](No-hidden-work).
 
 One maintainer with evenings and weekends, a dozen repositories, and a team of AI agents: a Claude lead with Claude
 subagents, OpenAI Codex, and GitHub Copilot's coding agent. Agents multiply output. Without a lead, review gates and one

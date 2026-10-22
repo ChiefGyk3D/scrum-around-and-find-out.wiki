@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at 722363d. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at 73329b0. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -119,7 +119,7 @@ model are grouped as `unknown`, sorted by agent and then model. The credit avera
 and show `unknown` when there are none, so a missing figure is never read as zero. `--json` carries the same table under
 `models`. [Lessons](Lessons) cite it.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/722363dae8c2373fb458cb88d04c59dda570354a/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/73329b03aa699d7f9a584c402213d2adddaeac02/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 
@@ -134,6 +134,8 @@ tells the session whether it is reachable. A guard runs before every Agent dispa
   `hooks` section of `agents.yaml` in the brief, which the maintainer adds only after saying yes.
 - While the local LLM was reachable at session start, the brief names a local step (`safo local run` or `llm-local`) or
   says `local-llm: n/a - <reason>`.
+- The brief has a line of its own, `issue: owner/repo#123` (or a Jira-style `issue: KEY-123`), naming an issue that exists and
+  is open. No hidden work: file the issue and put it on the board first ([No hidden work](No-hidden-work)).
 
 Start in warn mode, the default: the guard reports a broken rule and lets the dispatch go. After a few days of reading
 `safo hooks status` and `safo agents-status`, switch with `safo hooks mode block`, and the guard denies a dispatch that breaks
