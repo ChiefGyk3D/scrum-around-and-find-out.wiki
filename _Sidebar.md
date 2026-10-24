@@ -6,6 +6,7 @@
 - [Agent profiles](Profiles)
 - [Usage, routing and outcomes](Usage)
 - [No hidden work](No-hidden-work)
+- [Threat model before build](Threat-model)
 - [safo hooks](Hooks)
 - [Handoff](Handoff)
 - [The review loop](Review-loop)
