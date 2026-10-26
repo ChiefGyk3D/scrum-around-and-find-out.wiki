@@ -1,4 +1,4 @@
-> Generated from docs/act-then-report.md at e61f659. Edit the repository file, not the wiki.
+> Generated from docs/act-then-report.md at f5aac90. Edit the repository file, not the wiki.
 
 # Act, then report
 
