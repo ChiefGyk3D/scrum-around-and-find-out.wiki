@@ -1,4 +1,4 @@
-> Generated from docs/access-planning.md at 17b9509. Edit the repository file, not the wiki.
+> Generated from docs/access-planning.md at c441b1c. Edit the repository file, not the wiki.
 
 # Access planning
 
@@ -24,8 +24,7 @@ Approving a task includes planning its access ([Act, then report](Act-then-repor
 ## Why: 2026-10-25
 
 The Cloudflare work needed two consent trips, because the first request asked for too little. A "Full access" fallback was
-then offered. The write OAuth grant was left standing afterward. (Generalized: this states only what the tracking issue
-records.)
+then offered. The write OAuth grant was left standing afterward.
 
 Every extra consent screen costs the maintainer time. A broad fallback or a reused credential undoes the least privilege he
 sets for the account.
@@ -46,6 +45,4 @@ The end-of-job item below is the check.
 - [ ] End of job: write scopes dropped, or an issue and card say they remain and why.
 
 Related: [Act, then report](Act-then-report), [Done means verified](Done-means-verified),
-[The orchestrator](Orchestrator).
-
-Linked from the orchestrator and lessons pages in a follow-up after PR #112 merges.
+[The orchestrator](Orchestrator), [Lessons](Lessons).

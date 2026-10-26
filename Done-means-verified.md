@@ -1,4 +1,4 @@
-> Generated from docs/done-means-verified.md at 17b9509. Edit the repository file, not the wiki.
+> Generated from docs/done-means-verified.md at c441b1c. Edit the repository file, not the wiki.
 
 # Done means verified
 
@@ -32,8 +32,8 @@ A delete, a revocation, a visibility change or a force-cancel adds five things:
 - Five watcher reports that day were stale.
 - A state read was treated as current after the maintainer reported a different result.
 
-(Generalized: this lists only what the tracking issue records.) A false "done" costs the maintainer a broken page and a
-second debugging round, and it spends the trust that lets an agent work unattended.
+A false "done" costs the maintainer a broken page and a second debugging round, and it spends the trust that lets an
+agent work unattended.
 
 ## How it is enforced
 
@@ -52,6 +52,4 @@ Destructive step: fresh read of target and dependents; export; stop at first err
 ```
 
 Related: [Look before instructing](Look-before-instructing), [Access planning](Access-planning),
-[The review loop](Review-loop).
-
-Linked from the orchestrator and lessons pages in a follow-up after PR #112 merges.
+[The review loop](Review-loop), [The orchestrator](Orchestrator), [Lessons](Lessons).
