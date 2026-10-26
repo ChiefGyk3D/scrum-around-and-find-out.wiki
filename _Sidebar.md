@@ -8,6 +8,7 @@
 - [No hidden work](No-hidden-work)
 - [Threat model before build](Threat-model)
 - [safo hooks](Hooks)
+- [The orchestrator: the lead never waits](Orchestrator)
 - [Handoff](Handoff)
 - [The review loop](Review-loop)
 - [Claude Code plugins](Plugins)
