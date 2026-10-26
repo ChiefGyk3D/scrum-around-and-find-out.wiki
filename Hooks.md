@@ -1,4 +1,4 @@
-> Generated from docs/hooks.md at 6326210. Edit the repository file, not the wiki.
+> Generated from docs/hooks.md at a5863e6. Edit the repository file, not the wiki.
 
 # safo hooks
 
@@ -39,6 +39,9 @@ The lead session is a project manager; every wait is delegated ([The orchestrato
 lead session that waits in the foreground is flagged (`warn`) or denied (`block`) with `lead-waits` in the log and a
 message that says to rerun it with `run_in_background` or hand it to a Sonnet monitor agent. The message and the log carry
 the rule name only, never the command.
+
+What the guard does not decide is what to do about a hung step. That is orchestrator rule 4, in [The orchestrator](Orchestrator): if a
+standing ruling covers it, act on it and report; otherwise report it with evidence and a recommendation.
 
 A small tokenizer splits the call into simple commands, and a wait counts only at **command position**: the first word
 after leading `VAR=value` assignments, the shell keywords `do`, `then`, `else`, `if`, `!` and `{`, and these transparent

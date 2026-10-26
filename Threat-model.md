@@ -1,4 +1,4 @@
-> Generated from docs/threat-model.md at 6326210. Edit the repository file, not the wiki.
+> Generated from docs/threat-model.md at a5863e6. Edit the repository file, not the wiki.
 
 # Threat model before build
 

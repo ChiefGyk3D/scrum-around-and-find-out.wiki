@@ -9,6 +9,7 @@
 - [Threat model before build](Threat-model)
 - [safo hooks](Hooks)
 - [The orchestrator: the lead never waits](Orchestrator)
+- [Where unfixed security findings live](Security-findings)
 - [Handoff](Handoff)
 - [The review loop](Review-loop)
 - [Claude Code plugins](Plugins)

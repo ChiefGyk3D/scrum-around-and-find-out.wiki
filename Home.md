@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 6326210. Edit the repository file, not the wiki.
+> Generated from docs/home.md at a5863e6. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -16,6 +16,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Threat model before build](Threat-model): an AI-facing issue names its threat model, or says why none applies, and how the file itself is checked.
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
+- [Where unfixed security findings live](Security-findings): a safe summary in public, the detail in a local ignored path or a draft advisory.
 - [Handoff](Handoff): how work moves from a card to a merged pull request without losing the thread.
 - [The review loop](Review-loop): the implement, review, fix and adversarial cycle, with what the build showed.
 - [Claude Code plugins](Plugins): set up the Codex and Ollama plugins, and where each one fits.
