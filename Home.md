@@ -1,4 +1,4 @@
-> Generated from docs/home.md at a5863e6. Edit the repository file, not the wiki.
+> Generated from docs/home.md at d75d256. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -16,6 +16,10 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Threat model before build](Threat-model): an AI-facing issue names its threat model, or says why none applies, and how the file itself is checked.
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
+- [Look before instructing](Look-before-instructing): prior art, then the vendor's docs page, then the live system; never a click path from memory.
+- [Done means verified](Done-means-verified): "done" needs an observation this turn through the user's path, plus the destructive-step checklist.
+- [Access planning](Access-planning): plan the whole job, ask once for the union of scopes, no broader fallback, drop write scopes at the end.
+- [Act, then report](Act-then-report): a known fix inside approval is done this turn; the four reasons to ask; reports open with the result.
 - [Where unfixed security findings live](Security-findings): a safe summary in public, the detail in a local ignored path or a draft advisory.
 - [Handoff](Handoff): how work moves from a card to a merged pull request without losing the thread.
 - [The review loop](Review-loop): the implement, review, fix and adversarial cycle, with what the build showed.
