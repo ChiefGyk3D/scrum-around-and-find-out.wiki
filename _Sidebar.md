@@ -21,6 +21,7 @@
 - [Limits](Limits)
 - [The board](Board)
 - [board.yaml reference](Board-yaml)
+- [Approval issues](Approvals)
 - [agents-status](Agents-status)
 - [Lessons](Lessons)
 - [What the first month measured](Measurements)

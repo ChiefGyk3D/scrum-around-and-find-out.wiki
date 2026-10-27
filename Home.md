@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 59f6cb0. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 7d3db9a. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -27,6 +27,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Local LLM](Local-llm): what a local model is good and bad at, and the guard that keeps it from evicting a resident model.
 - [Limits](Limits): reading each tool's real usage and deciding when to switch.
 - [Board](Board) and the [board.yaml reference](Board-yaml): the project as code.
+- [Approval issues](Approvals): how a gate or change approval is read and what it must say.
 - [agents-status](Agents-status): one read-only view of what every agent is doing.
 - [Lessons](Lessons): what went wrong, the evidence, and the rule the code enforces now.
 - [Measurements](Measurements): what the first month measured, dated and aggregated, and what is not measured yet.
