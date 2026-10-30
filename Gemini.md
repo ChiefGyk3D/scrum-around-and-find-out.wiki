@@ -1,4 +1,4 @@
-> Generated from docs/gemini.md at d1fcd9d. Edit the repository file, not the wiki.
+> Generated from docs/gemini.md at e1518fe. Edit the repository file, not the wiki.
 
 # Gemini
 
