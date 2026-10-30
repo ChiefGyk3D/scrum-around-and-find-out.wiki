@@ -10,6 +10,8 @@
 - [Gemini](Gemini)
 - [Gemini keys](Gemini-keys)
 - [Gemini passkeys (assurance Tier 2): opt-in, hardware keys recommended](Gemini-passkeys)
+- [Gemini broker: design for the paid path](Gemini-broker)
+- [Gemini broker: threat model](Gemini-broker-threat-model)
 - [safo hooks](Hooks)
 - [The orchestrator: the lead never waits](Orchestrator)
 - [Look before instructing](Look-before-instructing)
