@@ -1,4 +1,4 @@
-> Generated from docs/gemini-passkeys.md at 1368e22. Edit the repository file, not the wiki.
+> Generated from docs/gemini-passkeys.md at 976aa10. Edit the repository file, not the wiki.
 
 # Gemini passkeys (assurance Tier 2): design, not shippable
 

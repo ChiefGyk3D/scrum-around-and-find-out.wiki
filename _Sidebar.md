@@ -20,6 +20,7 @@
 - [Handoff](Handoff)
 - [The review loop](Review-loop)
 - [Claude Code plugins](Plugins)
+- [Prerequisites](Prerequisites)
 - [Local LLM](Local-llm)
 - [Limits](Limits)
 - [The board](Board)
