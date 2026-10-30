@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 1a04ca6. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 1368e22. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -14,6 +14,9 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Usage, routing and outcomes](Usage): measure what each agent has left, get a recommendation, and keep a log of how it went.
 - [No hidden work](No-hidden-work): the hard rule: an issue and a board card before any work starts, and how it is enforced.
 - [Threat model before build](Threat-model): an AI-facing issue names its threat model, or says why none applies, and how the file itself is checked.
+- [Gemini](Gemini): the free-only provider for public material, and the approval gate on every paid call.
+- [Gemini keys](Gemini-keys): enrolling, rotating, backing up and revoking the security keys that sign paid approvals.
+- [Gemini passkeys](Gemini-passkeys): the passkey tier, designed and tested against a fake verifier, not shippable until a dependency is chosen.
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
 - [Look before instructing](Look-before-instructing): prior art, then the vendor's docs page, then the live system; never a click path from memory.
