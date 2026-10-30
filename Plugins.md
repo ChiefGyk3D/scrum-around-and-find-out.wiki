@@ -1,4 +1,4 @@
-> Generated from docs/plugins.md at e1518fe. Edit the repository file, not the wiki.
+> Generated from docs/plugins.md at d2aa04b. Edit the repository file, not the wiki.
 
 # Claude Code plugins
 

@@ -9,7 +9,7 @@
 - [Threat model before build](Threat-model)
 - [Gemini](Gemini)
 - [Gemini keys](Gemini-keys)
-- [Gemini passkeys (assurance Tier 2): design, not shippable](Gemini-passkeys)
+- [Gemini passkeys (assurance Tier 2): opt-in, hardware keys recommended](Gemini-passkeys)
 - [safo hooks](Hooks)
 - [The orchestrator: the lead never waits](Orchestrator)
 - [Look before instructing](Look-before-instructing)

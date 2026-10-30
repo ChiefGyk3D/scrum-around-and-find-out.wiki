@@ -1,4 +1,4 @@
-> Generated from docs/gemini.md at e1518fe. Edit the repository file, not the wiki.
+> Generated from docs/gemini.md at d2aa04b. Edit the repository file, not the wiki.
 
 # Gemini
 
@@ -190,7 +190,7 @@ the canonical text, nothing else). The ledger file versus the signed head.
   nobody holds root.
 - **Software and agent-held keys** are weaker than a hardware key. They work only with a written opt-in, and `keys check`
   says so.
-- **Assurance Tier 2 (passkeys) is not built.** See [Gemini keys](Gemini-keys).
+- **Assurance Tier 2 (passkeys) is verification only.** Real signature checks exist; the enrollment page and the approval wiring do not, and it is opt-in. See [Gemini passkeys](Gemini-passkeys).
 
 ## The ledger
 
