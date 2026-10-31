@@ -1,4 +1,4 @@
-> Generated from docs/adoption.md at 4d2dc14. Edit the repository file, not the wiki.
+> Generated from docs/adoption.md at 90e6ed2. Edit the repository file, not the wiki.
 
 # Adoption
 
@@ -21,7 +21,7 @@ A repository the App is not installed on answers NOT_FOUND to the App's token. `
 
 ## 2. Write `board.yaml`
 
-Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/4d2dc14eb157ecdefe9255073c5bbe4e38179d30/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
+Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/90e6ed29616feaf2571faa173242297833527bd1/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
 `project.number` out to have `bootstrap` create the project.
 
 ## 3. Bootstrap, then audit
@@ -68,6 +68,7 @@ jobs:
         with:
           mode: ${{ github.event_name == 'issues' && 'sync' || 'reconcile' }}
           board-file: board.yaml
+          trusted-ref: ${{ github.sha }}
           client-id: ${{ vars.BOARD_APP_CLIENT_ID }}
           private-key: ${{ secrets.BOARD_APP_PRIVATE_KEY }}
 ```
@@ -75,6 +76,8 @@ jobs:
 Pin by commit with the version in a comment; Dependabot moves both. Pull requests reach the board through the weekly
 `reconcile`. To react to pull-request events as well, use `pull_request_target` and read the trust boundary below first:
 the board-less inputs (`project-url` and the status inputs, no `board-file`) exist for that job, which needs no checkout.
+What the Action trusts from the caller, and what it guarantees, is on [The Action](Action): a credential is used only
+on the listed events, and the board file is read from the commit named by `trusted-ref` (default: the commit the run is on).
 
 ## 5. Optional: the agent plugins
 
