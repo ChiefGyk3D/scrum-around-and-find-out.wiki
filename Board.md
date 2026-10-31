@@ -1,4 +1,4 @@
-> Generated from docs/board.md at 3e8255c. Edit the repository file, not the wiki.
+> Generated from docs/board.md at e016882. Edit the repository file, not the wiki.
 
 # The board
 
