@@ -1,4 +1,4 @@
-> Generated from docs/security-findings.md at 72f18d9. Edit the repository file, not the wiki.
+> Generated from docs/security-findings.md at 223bc0c. Edit the repository file, not the wiki.
 
 # Where unfixed security findings live
 
