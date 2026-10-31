@@ -1,4 +1,4 @@
-> Generated from docs/routing.md at e016882. Edit the repository file, not the wiki.
+> Generated from docs/routing.md at 5a1fa09. Edit the repository file, not the wiki.
 
 # Routing
 
