@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 6dbec97. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 8c52c25. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -17,6 +17,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [SAFO threat model](Safo-threat-model): the threat model of SAFO as a whole: assets, actors, trust boundaries, 25 ranked risks, a mitigation and a verification for each, and what SAFO does not guarantee.
 - [Gemini](Gemini): the free-only provider for public material, and the approval gate on every paid call.
 - [Gemini keys](Gemini-keys): enrolling, rotating, backing up and revoking the security keys that sign paid approvals.
+- [Gemini enrollment](Gemini-enrollment): the maintainer runbook: enroll hardware keys, test a second device, make a release key, build the root-owned signer lines, rotate and revoke; plus a read-only preflight.
 - [Gemini passkeys](Gemini-passkeys): the opt-in passkey tier: real ES256 and EdDSA verification (optional `safo[passkeys]` extra); enrollment and approval wiring not built.
 - [Gemini broker](Gemini-broker): the design of the privileged broker that will hold the paid key, the approval records and the spend ledger, with image generation as the first case. Design only.
 - [Gemini broker threat model](Gemini-broker-threat-model): assets, actors, ranked risks, mitigations and verifications for that design.

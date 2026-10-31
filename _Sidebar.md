@@ -10,6 +10,7 @@
 - [SAFO threat model](Safo-threat-model)
 - [Gemini](Gemini)
 - [Gemini keys](Gemini-keys)
+- [Gemini enrollment runbook (maintainer side, #263)](Gemini-enrollment)
 - [Gemini passkeys (assurance Tier 2): opt-in, hardware keys recommended](Gemini-passkeys)
 - [Gemini broker: design for the paid path](Gemini-broker)
 - [Gemini broker: threat model](Gemini-broker-threat-model)
