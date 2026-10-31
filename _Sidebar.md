@@ -7,6 +7,7 @@
 - [Usage, routing and outcomes](Usage)
 - [No hidden work](No-hidden-work)
 - [Threat model before build](Threat-model)
+- [SAFO threat model](Safo-threat-model)
 - [Gemini](Gemini)
 - [Gemini keys](Gemini-keys)
 - [Gemini passkeys (assurance Tier 2): opt-in, hardware keys recommended](Gemini-passkeys)

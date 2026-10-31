@@ -1,4 +1,4 @@
-> Generated from docs/threat-model.md at 90e6ed2. Edit the repository file, not the wiki.
+> Generated from docs/threat-model.md at 016420b. Edit the repository file, not the wiki.
 
 # Threat model before build
 
@@ -9,6 +9,9 @@ work, found by `safo audit` when it is missing.
 This page is about the step. The model itself is an [OWASP Threat Dragon](https://github.com/OWASP/threat-dragon) file
 kept in the repository, and checking that the file is well formed and moves with the code is a reusable workflow in
 [git-your-ship-together](https://github.com/ChiefGyk3D/git-your-ship-together) (`threat-model.yml`), not something SAFO builds.
+
+SAFO's own model, for the whole of SAFO, is [SAFO threat model](Safo-threat-model), kept as the Threat Dragon file
+[docs/threat-model/safo.threat-dragon.json](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/main/docs/threat-model/safo.threat-dragon.json).
 
 ## The line
 

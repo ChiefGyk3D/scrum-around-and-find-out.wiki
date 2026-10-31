@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 90e6ed2. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 016420b. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -14,6 +14,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Usage, routing and outcomes](Usage): measure what each agent has left, get a recommendation, and keep a log of how it went.
 - [No hidden work](No-hidden-work): the hard rule: an issue and a board card before any work starts, and how it is enforced.
 - [Threat model before build](Threat-model): an AI-facing issue names its threat model, or says why none applies, and how the file itself is checked.
+- [SAFO threat model](Safo-threat-model): the threat model of SAFO as a whole: assets, actors, trust boundaries, 25 ranked risks, a mitigation and a verification for each, and what SAFO does not guarantee.
 - [Gemini](Gemini): the free-only provider for public material, and the approval gate on every paid call.
 - [Gemini keys](Gemini-keys): enrolling, rotating, backing up and revoking the security keys that sign paid approvals.
 - [Gemini passkeys](Gemini-passkeys): the opt-in passkey tier: real ES256 and EdDSA verification (optional `safo[passkeys]` extra); enrollment and approval wiring not built.
