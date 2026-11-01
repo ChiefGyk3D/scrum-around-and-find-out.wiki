@@ -1,4 +1,4 @@
-> Generated from docs/orchestrator.md at 2bdfa78. Edit the repository file, not the wiki.
+> Generated from docs/orchestrator.md at c294f21. Edit the repository file, not the wiki.
 
 # The orchestrator: the lead never waits
 

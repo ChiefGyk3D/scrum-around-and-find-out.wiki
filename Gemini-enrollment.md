@@ -1,4 +1,4 @@
-> Generated from docs/gemini-enrollment.md at 2bdfa78. Edit the repository file, not the wiki.
+> Generated from docs/gemini-enrollment.md at c294f21. Edit the repository file, not the wiki.
 
 # Gemini enrollment runbook (maintainer side, #263)
 
