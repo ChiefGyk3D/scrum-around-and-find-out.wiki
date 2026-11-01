@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 223bc0c. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 3db3377. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 

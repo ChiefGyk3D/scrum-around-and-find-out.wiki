@@ -1,4 +1,4 @@
-> Generated from docs/gemini.md at 223bc0c. Edit the repository file, not the wiki.
+> Generated from docs/gemini.md at 3db3377. Edit the repository file, not the wiki.
 
 # Gemini
 
@@ -72,7 +72,7 @@ there looking active.
   read as paid steps and denied. This is the guard grammar after #287: the guard no longer looks up an approval record,
   because no such record exists any more.
 
-The caps (2 USD per job, 10 USD per month), the price table, the approval text (version 3, with the prompt digest and the
+The caps (10 USD per month, and 2.50 USD per job in the testing phase; the first design said 2 USD per job), the price table, the approval text (version 3, with the prompt digest and the
 nonce), the single-use and replay rules, the spend ledger and the image handling are the broker's, and are documented in
 [Gemini broker](Gemini-broker) and [its threat model](Gemini-broker-threat-model).
 
