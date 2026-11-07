@@ -1,4 +1,4 @@
-> Generated from docs/gemini-keys.md at 463c5e7. Edit the repository file, not the wiki.
+> Generated from docs/gemini-keys.md at a5dc358. Edit the repository file, not the wiki.
 
 # Gemini keys
 
