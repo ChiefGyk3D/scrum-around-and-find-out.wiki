@@ -5,6 +5,7 @@
 - [Personas](Personas)
 - [Agent profiles](Profiles)
 - [Usage, routing and outcomes](Usage)
+- [safo-ship: the merge watcher](Ship)
 - [No hidden work](No-hidden-work)
 - [Threat model before build](Threat-model)
 - [SAFO threat model](Safo-threat-model)

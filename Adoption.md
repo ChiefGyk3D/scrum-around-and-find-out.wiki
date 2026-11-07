@@ -1,4 +1,4 @@
-> Generated from docs/adoption.md at eaa79e2. Edit the repository file, not the wiki.
+> Generated from docs/adoption.md at 463c5e7. Edit the repository file, not the wiki.
 
 # Adoption
 
@@ -21,7 +21,7 @@ A repository the App is not installed on answers NOT_FOUND to the App's token. `
 
 ## 2. Write `board.yaml`
 
-Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/eaa79e27beacd34433e1e5bf8db207c760fba7f0/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
+Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/463c5e7122c79fbfb3feb2a47b01cf5451b08973/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
 `project.number` out to have `bootstrap` create the project.
 
 ## 3. Bootstrap, then audit
