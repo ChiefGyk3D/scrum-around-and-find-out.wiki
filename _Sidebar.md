@@ -28,6 +28,7 @@
 - [Claude Code plugins](Plugins)
 - [Prerequisites](Prerequisites)
 - [Local LLM](Local-llm)
+- [The shared GitHub API budget (\`ghw\`, \`safo-ratebudget\`)](Ratebudget)
 - [Limits](Limits)
 - [The board](Board)
 - [board.yaml reference](Board-yaml)

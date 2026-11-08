@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 5dd0d87. Edit the repository file, not the wiki.
+> Generated from docs/home.md at d4f6ddc. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -35,6 +35,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Claude Code plugins](Plugins): set up the Codex and Ollama plugins, and where each one fits.
 - [Prerequisites](Prerequisites): the tools, plugins, packs and accounts SAFO leans on, with verified minimum versions, and `safo doctor` to check them.
 - [Local LLM](Local-llm): what a local model is good and bad at, and the guard that keeps it from evicting a resident model.
+- [Shared GitHub API budget and card edits](Ratebudget): `ghw`, `safo-ratebudget` and `safo-card`: one budget view for every session, one REST call per card edit.
 - [Limits](Limits): reading each tool's real usage and deciding when to switch.
 - [Board](Board) and the [board.yaml reference](Board-yaml): the project as code.
 - [Approval issues](Approvals): how a gate or change approval is read and what it must say.
