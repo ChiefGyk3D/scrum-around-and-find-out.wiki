@@ -1,4 +1,4 @@
-> Generated from docs/roles.md at d4f6ddc. Edit the repository file, not the wiki.
+> Generated from docs/roles.md at 84c1493. Edit the repository file, not the wiki.
 
 # Roles
 
