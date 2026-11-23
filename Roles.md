@@ -1,4 +1,4 @@
-> Generated from docs/roles.md at 75cabb7. Edit the repository file, not the wiki.
+> Generated from docs/roles.md at dbd5534. Edit the repository file, not the wiki.
 
 # Roles
 

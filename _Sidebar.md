@@ -17,6 +17,7 @@
 - [Gemini broker: threat model](Gemini-broker-threat-model)
 - [The Action: what it trusts from its caller](Action)
 - [safo hooks](Hooks)
+- [safo-rmguard: guard the shared dev directories against deletes, truncation and moves](Rmguard)
 - [The orchestrator: the lead never waits](Orchestrator)
 - [Look before instructing](Look-before-instructing)
 - [Done means verified](Done-means-verified)

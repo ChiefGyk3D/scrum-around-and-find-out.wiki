@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 75cabb7. Edit the repository file, not the wiki.
+> Generated from docs/home.md at dbd5534. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -24,6 +24,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Gemini broker threat model](Gemini-broker-threat-model): assets, actors, ranked risks, mitigations and verifications for that design.
 - [The Action](Action): what it trusts from its caller: the trusted events, the bound revision the board file is read from, and what is and is not guaranteed.
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
+- [safo-rmguard](Rmguard): the Bash hook that blocks wildcard and parent deletes in shared dev directories.
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
 - [Look before instructing](Look-before-instructing): prior art, then the vendor's docs page, then the live system; never a click path from memory.
 - [Done means verified](Done-means-verified): "done" needs an observation this turn through the user's path, plus the destructive-step checklist.
