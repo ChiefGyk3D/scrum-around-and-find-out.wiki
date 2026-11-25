@@ -30,6 +30,7 @@
 - [Prerequisites](Prerequisites)
 - [Local LLM](Local-llm)
 - [The shared GitHub API budget (\`ghw\`, \`safo-ratebudget\`)](Ratebudget)
+- [The idea gate and the cross-project line (\`safo-file\`)](File)
 - [Limits](Limits)
 - [The board](Board)
 - [board.yaml reference](Board-yaml)
