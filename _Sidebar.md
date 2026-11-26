@@ -29,6 +29,7 @@
 - [Claude Code plugins](Plugins)
 - [Prerequisites](Prerequisites)
 - [Local LLM](Local-llm)
+- [Local LLM evaluation](Local-eval)
 - [The shared GitHub API budget (\`ghw\`, \`safo-ratebudget\`)](Ratebudget)
 - [The idea gate and the cross-project line (\`safo-file\`)](File)
 - [Limits](Limits)
