@@ -36,6 +36,7 @@
 - [board.yaml reference](Board-yaml)
 - [Approval issues](Approvals)
 - [agents-status](Agents-status)
+- [Activity](Activity)
 - [Lessons](Lessons)
 - [What the first month measured](Measurements)
 - [Adoption](Adoption)
