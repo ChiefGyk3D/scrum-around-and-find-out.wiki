@@ -1,4 +1,4 @@
-> Generated from docs/ship.md at 17de468. Edit the repository file, not the wiki.
+> Generated from docs/ship.md at 50b816f. Edit the repository file, not the wiki.
 
 # safo-ship: the merge watcher
 
