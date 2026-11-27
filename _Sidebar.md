@@ -6,6 +6,7 @@
 - [Agent profiles](Profiles)
 - [Usage, routing and outcomes](Usage)
 - [Spend report](Spend-report)
+- [Impacted tests](Impacted-tests)
 - [safo-ship: the merge watcher](Ship)
 - [No hidden work](No-hidden-work)
 - [Threat model before build](Threat-model)
