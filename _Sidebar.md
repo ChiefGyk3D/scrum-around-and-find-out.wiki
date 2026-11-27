@@ -29,6 +29,7 @@
 - [Claude Code plugins](Plugins)
 - [Prerequisites](Prerequisites)
 - [Local LLM](Local-llm)
+- [Local-first drafts and digests (\`safo-draft\`)](Local-draft)
 - [Local LLM evaluation](Local-eval)
 - [Runner-first briefs](Runner-first)
 - [The shared GitHub API budget (\`ghw\`, \`safo-ratebudget\`)](Ratebudget)
