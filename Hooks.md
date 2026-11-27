@@ -1,4 +1,4 @@
-> Generated from docs/hooks.md at 2c79b16. Edit the repository file, not the wiki.
+> Generated from docs/hooks.md at ea4c7bc. Edit the repository file, not the wiki.
 
 # safo hooks
 

@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at 2c79b16. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at ea4c7bc. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -217,7 +217,7 @@ program that holds the log open, or writes to it, while SAFO appends is writing 
 silently lost**, with no error on either side. Edit or inspect it only while no `safo` command is running, and reopen the
 file afterwards. A line longer than 16 KiB is not a record: it is refused on read and on append, naming the line.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/2c79b16d14808a921918e5817c0a39178c40beac/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/ea4c7bcd7585899f8a3e7c910d5abc217e4f4a5d/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 

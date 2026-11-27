@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 2c79b16. Edit the repository file, not the wiki.
+> Generated from docs/home.md at ea4c7bc. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -12,6 +12,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Personas](Personas): the four roles (implementer, reviewer, adversarial reviewer, transcriber) and six packs defined in the Department of Internal Arguments, how SAFO relates to them, and how to install and update them.
 - [Agent profiles](Profiles): how to brief each agent, with every claim tied to a pointer at a measurement (the loader, the evidence check and the rendering into `examples/harness/` are built).
 - [Usage, routing and outcomes](Usage): measure what each agent has left, get a recommendation, and keep a log of how it went.
+- [Spend report](Spend-report): `safo spend`, the weekly weighted token-spend report and stored baseline every token-savings change is measured by.
 - [safo-ship](Ship): the tested merge watcher: pins the head, waits for `CI green` and every required check, checks review threads, merges that commit.
 - [No hidden work](No-hidden-work): the hard rule: an issue and a board card before any work starts, and how it is enforced.
 - [Threat model before build](Threat-model): an AI-facing issue names its threat model, or says why none applies, and how the file itself is checked.
