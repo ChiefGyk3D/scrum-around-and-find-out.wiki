@@ -1,4 +1,4 @@
-> Generated from docs/action.md at ea4c7bc. Edit the repository file, not the wiki.
+> Generated from docs/action.md at 9805dfb. Edit the repository file, not the wiki.
 
 # The Action: what it trusts from its caller
 

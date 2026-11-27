@@ -1,4 +1,4 @@
-> Generated from docs/measurements.md at ea4c7bc. Edit the repository file, not the wiki.
+> Generated from docs/measurements.md at 9805dfb. Edit the repository file, not the wiki.
 
 # What the first month measured
 
