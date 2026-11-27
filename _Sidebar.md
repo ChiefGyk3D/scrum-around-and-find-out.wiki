@@ -9,6 +9,7 @@
 - [Port ledger: SAFO and the portable edition](Port-ledger)
 - [Impacted tests](Impacted-tests)
 - [safo-ship: the merge watcher](Ship)
+- [safo-threads](Threads)
 - [No hidden work](No-hidden-work)
 - [Threat model before build](Threat-model)
 - [SAFO threat model](Safo-threat-model)
