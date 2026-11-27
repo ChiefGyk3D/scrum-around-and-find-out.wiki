@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at 9805dfb. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at a3fc5fc. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -99,6 +99,11 @@ Model and prompt shape: `gemma4:12b` at 131072 for longer inputs and `qwen3.5:4b
 `num_ctx` the model is loaded with, and `think=false` for cheap text tasks. The brief template line
 (`local-llm: step N drafts X with llm-local; agent verifies every claim`) belongs to the DoIA and dotfiles brief
 template, not to this repository.
+
+## Spend report
+
+`safo spend [--week ISO-WEEK|all] [--baseline PATH] [--json PATH]` is the weekly weighted token-spend report with a stored
+baseline: read-only, counts only. Weights, inputs, the baseline file and bounds are in [Spend report](Spend-report).
 
 ## Routing
 
@@ -217,7 +222,7 @@ program that holds the log open, or writes to it, while SAFO appends is writing 
 silently lost**, with no error on either side. Edit or inspect it only while no `safo` command is running, and reopen the
 file afterwards. A line longer than 16 KiB is not a record: it is refused on read and on append, naming the line.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/9805dfb53866ef5c759d554cb3994f1518f5d88a/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/a3fc5fcd85c70dd4c00d0b93a24363e3b7382b92/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 

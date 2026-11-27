@@ -1,4 +1,4 @@
-> Generated from docs/hooks.md at 9805dfb. Edit the repository file, not the wiki.
+> Generated from docs/hooks.md at a3fc5fc. Edit the repository file, not the wiki.
 
 # safo hooks
 
@@ -13,6 +13,8 @@ approval token, and that includes a model that a prompt injection has talked int
 | `safo-guard` (or `python3 -m safo.guard`) | PreToolUse, matcher `Agent\|Task\|Bash` | The guard's own entry point, the command `install` writes (see [The guard's own entry point](#the-guards-own-entry-point)). Checks each subagent brief against four rules (below), and each Bash call of the lead against the lead-never-waits rule (the fifth). Two more rules cover Gemini (the sixth and seventh, which deny in every mode). A rerun of `install` moves an older `Agent\|Task` matcher to this one. |
 | `safo hooks mode warn\|block` | none | `warn` reports a broken rule and allows the dispatch (the default); `block` denies it. |
 | `safo hooks status [--session ID --agents PATH] [--settings PATH]` | none | Which form of the guard hook is installed (`new`, `legacy`, `mixed`, `absent`, `ineffective`, `unknown`), the mode, the retained counts, the health of the hooks and of the last probe. |
+
+A new top-level `safo` command (a new mode) must also be added to the `TOP_LEVEL_COMMANDS` tuple in `src/safo/modes/hooks.py`. The guard reads that tuple instead of importing the mode registry, so a command missing from it is read as a stray word after `hooks`. A test (`test_the_static_top_level_commands_match_the_real_registry`) fails when the tuple and the registry differ. The tuple is guard code: change it only with the owner's explicit OK (see [`safo-wait-ci`](Ship)).
 
 The probe also runs the runner's read-only status command when `SAFO_RUNNER_STATUS` is set (a command line, no shell, 8 s; for example `ssh <host> status`). Exit 0 is reachable, exit 75 is busy (retry or wait, no notice), any other exit, a command that cannot start or a timeout is not seen. Unset or blank means not applicable, never an error. When the local LLM or the runner is not seen, the session line tells the owner to be told that turn, before troubleshooting or any workaround, and to be asked four choices: yes (continue without it, temporary, scoped to named tasks), no, retry, troubleshoot. A hook line is not approval (#462).
 
