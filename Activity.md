@@ -1,4 +1,4 @@
-> Generated from docs/activity.md at 73545ad. Edit the repository file, not the wiki.
+> Generated from docs/activity.md at ef99364. Edit the repository file, not the wiki.
 
 # Activity
 
