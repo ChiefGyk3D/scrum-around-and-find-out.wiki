@@ -1,4 +1,4 @@
-> Generated from docs/gemini-passkeys.md at c7d960d. Edit the repository file, not the wiki.
+> Generated from docs/gemini-passkeys.md at 8cc47c8. Edit the repository file, not the wiki.
 
 # Gemini passkeys (assurance Tier 2): opt-in, hardware keys recommended
 

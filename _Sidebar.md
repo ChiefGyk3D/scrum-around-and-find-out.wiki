@@ -7,6 +7,7 @@
 - [Usage, routing and outcomes](Usage)
 - [Spend report](Spend-report)
 - [Port ledger: SAFO and the portable edition](Port-ledger)
+- [safo-digest: run a command, keep the full output out of the lead's context](Digest)
 - [Impacted tests](Impacted-tests)
 - [safo-ship: the merge watcher](Ship)
 - [safo-threads](Threads)
