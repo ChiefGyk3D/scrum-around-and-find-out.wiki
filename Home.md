@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 32253d2. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 28795c2. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -28,6 +28,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [The Action](Action): what it trusts from its caller: the trusted events, the bound revision the board file is read from, and what is and is not guaranteed.
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
 - [safo-rmguard](Rmguard): the Bash hook that blocks wildcard and parent deletes in shared dev directories.
+- [safo-idle-check](Idle-check): the Stop hook that blocks the end of a turn while workers are under the floor and ready work exists.
 - [safo-codex-run repository checks](Codex-run): what the wrapper checks in a worktree before codex starts, and the residual risk it does not close.
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
 - [Look before instructing](Look-before-instructing): prior art, then the vendor's docs page, then the live system; never a click path from memory.
