@@ -1,4 +1,4 @@
-> Generated from docs/why.md at 551091c. Edit the repository file, not the wiki.
+> Generated from docs/why.md at 1c63bb9. Edit the repository file, not the wiki.
 
 # Why
 
