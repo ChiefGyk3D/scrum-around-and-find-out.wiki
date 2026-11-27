@@ -1,4 +1,4 @@
-> Generated from docs/home.md at a1fb9c7. Edit the repository file, not the wiki.
+> Generated from docs/home.md at af9e85b. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -47,6 +47,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Local LLM evaluation](Local-eval): how well the local models do on the work SAFO routes to them, scored by code only, and the routing table.
 - [Runner-first](Runner-first): `safo-runner-check`, which keeps heavy work on a public repo for the runner and prints the ra-remote command.
 - [Shared GitHub API budget and card edits](Ratebudget): `ghw`, `safo-ratebudget` and `safo-card`: one budget view for every session, one REST call per card edit.
+- [safo-cards](Cards): sets Kind, Epic and Effort (with Area and Priority defaults) on cards from a table at issue creation, REST only, read back after every write.
 - [Kind for open cards and a reconcile write cap](Board-kind): `safo kind` writes Kind from rules and an approved map; `reconcile --max-writes` stops cleanly.
 - [The idea gate and cross-project line](File): `safo-file` matches an idea against the tracked repos, `gh repo list` and memory, requires one answer, and counts cross-project issues.
 - [Limits](Limits): reading each tool's real usage and deciding when to switch.

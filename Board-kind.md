@@ -1,4 +1,4 @@
-> Generated from docs/board-kind.md at a1fb9c7. Edit the repository file, not the wiki.
+> Generated from docs/board-kind.md at af9e85b. Edit the repository file, not the wiki.
 
 # Kind for a board's open cards, and write controls for reconcile
 

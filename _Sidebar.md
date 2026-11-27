@@ -40,6 +40,7 @@
 - [Local LLM evaluation](Local-eval)
 - [Runner-first briefs](Runner-first)
 - [The shared GitHub API budget (\`ghw\`, \`safo-ratebudget\`)](Ratebudget)
+- [safo-cards](Cards)
 - [Kind for a board's open cards, and write controls for reconcile](Board-kind)
 - [The idea gate and the cross-project line (\`safo-file\`)](File)
 - [Limits](Limits)
