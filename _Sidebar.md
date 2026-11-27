@@ -38,6 +38,7 @@
 - [Local LLM](Local-llm)
 - [Local-first drafts and digests (\`safo-draft\`)](Local-draft)
 - [Local LLM evaluation](Local-eval)
+- [Brief secret scan (\`safo-brief-scan\`)](Brief-scan)
 - [safo-remerge](Remerge)
 - [Runner-first briefs](Runner-first)
 - [The shared GitHub API budget (\`ghw\`, \`safo-ratebudget\`)](Ratebudget)
