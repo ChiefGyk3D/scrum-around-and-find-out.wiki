@@ -1,4 +1,4 @@
-> Generated from docs/rmguard.md at 1e0c6a7. Edit the repository file, not the wiki.
+> Generated from docs/rmguard.md at c7d960d. Edit the repository file, not the wiki.
 
 # safo-rmguard: guard the shared dev directories against deletes, truncation and moves
 
