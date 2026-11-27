@@ -1,4 +1,4 @@
-> Generated from docs/home.md at cf1dec8. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 9bfe6d1. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -13,6 +13,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Agent profiles](Profiles): how to brief each agent, with every claim tied to a pointer at a measurement (the loader, the evidence check and the rendering into `examples/harness/` are built).
 - [Usage, routing and outcomes](Usage): measure what each agent has left, get a recommendation, and keep a log of how it went.
 - [Spend report](Spend-report): `safo spend`, the weekly weighted token-spend report and stored baseline every token-savings change is measured by.
+- [Port ledger](Port-ledger): one row per SAFO item with its port decision for the portable edition: ported, port as configurable, proposed, or not ported and why.
 - [Impacted tests](Impacted-tests): `scripts/impacted-tests.py`, which changed files map to which tests for a targeted run, and when it says run the full suite. CI stays the judge.
 - [safo-ship](Ship): the tested merge watcher: pins the head, waits for `CI green` and every required check, checks review threads, merges that commit.
 - [No hidden work](No-hidden-work): the hard rule: an issue and a board card before any work starts, and how it is enforced.
