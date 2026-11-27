@@ -25,6 +25,7 @@
 - [\`safo-idle-check\`: the never-idle Stop hook (#578)](Idle-check)
 - [safo-codex-run: repository checks](Codex-run)
 - [The orchestrator: the lead never waits](Orchestrator)
+- [Branch-protection drift audit (\`safo protection --all\`)](Protection-audit)
 - [Look before instructing](Look-before-instructing)
 - [Done means verified](Done-means-verified)
 - [Access planning](Access-planning)
