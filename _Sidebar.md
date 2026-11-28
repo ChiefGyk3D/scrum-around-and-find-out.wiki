@@ -15,6 +15,7 @@
 - [No hidden work](No-hidden-work)
 - [Threat model before build](Threat-model)
 - [SAFO threat model](Safo-threat-model)
+- [Untrusted text paths to models](Untrusted-model-paths)
 - [Gemini](Gemini)
 - [Gemini keys](Gemini-keys)
 - [Gemini enrollment runbook (maintainer side, #263)](Gemini-enrollment)

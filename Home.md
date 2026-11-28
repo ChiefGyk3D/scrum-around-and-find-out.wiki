@@ -1,4 +1,4 @@
-> Generated from docs/home.md at f982870. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 4008ca8. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -22,6 +22,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [No hidden work](No-hidden-work): the hard rule: an issue and a board card before any work starts, and how it is enforced.
 - [Threat model before build](Threat-model): an AI-facing issue names its threat model, or says why none applies, and how the file itself is checked.
 - [SAFO threat model](Safo-threat-model): the threat model of SAFO as a whole: assets, actors, trust boundaries, 25 ranked risks, a mitigation and a verification for each, and what SAFO does not guarantee.
+- [Untrusted model paths](Untrusted-model-paths): every path that sends text to a model, with its inputs, outputs, privileges, guards and open gaps.
 - [Gemini](Gemini): the free-only provider for public material, and the approval gate on every paid call.
 - [Gemini keys](Gemini-keys): enrolling, rotating, backing up and revoking the security keys that sign paid approvals.
 - [Gemini enrollment](Gemini-enrollment): the maintainer runbook: enroll hardware keys, test a second device, make a release key, build the root-owned signer lines, rotate and revoke; plus a read-only preflight.
