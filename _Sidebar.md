@@ -29,6 +29,7 @@
 - [safo-codex-run: repository checks](Codex-run)
 - [The orchestrator: the lead never waits](Orchestrator)
 - [Branch-protection drift audit (\`safo protection --all\`)](Protection-audit)
+- [The branch-protection baseline and how to roll it out](Branch-protection-baseline)
 - [Look before instructing](Look-before-instructing)
 - [Done means verified](Done-means-verified)
 - [Access planning](Access-planning)

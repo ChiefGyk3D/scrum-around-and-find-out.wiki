@@ -1,4 +1,4 @@
-> Generated from docs/no-hidden-work.md at 884b859. Edit the repository file, not the wiki.
+> Generated from docs/no-hidden-work.md at 6cb1e0b. Edit the repository file, not the wiki.
 
 # No hidden work
 
@@ -105,6 +105,10 @@ explicitly. Force pushes are blocked by a classic rule that disallows them or a 
 A rule that someone can get around does not hold the gate: a ruleset with any bypass actor, a force-push bypass allowance,
 and (only when asked for, see below) a classic rule that does not apply to administrators. One rule nobody can bypass is
 enough.
+
+The standard the baseline writes (owner decision, issue #541) is: `CI green` required, the branch up to date before merging
+(strict), conversation resolution on, no force push, no deletion; a repository with no `CI green` check gets the BASIC
+gate (no force push, no deletion). See [Branch-protection baseline](Branch-protection-baseline).
 
 ```yaml
 rules:

@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 884b859. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 6cb1e0b. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -36,6 +36,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [safo-codex-run repository checks](Codex-run): what the wrapper checks in a worktree before codex starts, and the residual risk it does not close.
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
 - [Protection audit](Protection-audit): `safo protection --all` audits every board repository's default branch against the standard.
+- [Branch-protection baseline](Branch-protection-baseline): the standard (CI green, strict, conversation resolution), the BASIC gate, secret scanning, and the owner-run rollout plan.
 - [Look before instructing](Look-before-instructing): prior art, then the vendor's docs page, then the live system; never a click path from memory.
 - [Done means verified](Done-means-verified): "done" needs an observation this turn through the user's path, plus the destructive-step checklist.
 - [Access planning](Access-planning): plan the whole job, ask once for the union of scopes, no broader fallback, drop write scopes at the end.

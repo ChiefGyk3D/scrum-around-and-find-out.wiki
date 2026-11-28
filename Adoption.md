@@ -1,4 +1,4 @@
-> Generated from docs/adoption.md at 884b859. Edit the repository file, not the wiki.
+> Generated from docs/adoption.md at 6cb1e0b. Edit the repository file, not the wiki.
 
 # Adoption
 
@@ -21,7 +21,7 @@ A repository the App is not installed on answers NOT_FOUND to the App's token. `
 
 ## 2. Write `board.yaml`
 
-Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/884b8591a43e2ebe58137a280f1892e3406f3cd5/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
+Start from [examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/6cb1e0b1946d6c7fa5be3216103e94f795c1fd3d/examples/renegade-penguin.yaml) and the [reference](Board-yaml). Leave
 `project.number` out to have `bootstrap` create the project.
 
 ## 3. Bootstrap, then audit
@@ -139,6 +139,8 @@ around this Action with the same inputs it always had; bump the pin.
 A code owner file is only a file until branch protection makes GitHub enforce it. `safo protection` reads the default
 branch's protection back and says which required condition does not hold. It sends GET requests only, needs read access,
 and changes nothing; you apply the protection yourself.
+The script that applies the standard (up to date, conversation resolution, the BASIC gate, secret scanning) is
+`scripts/apply-baseline.sh`; see [Branch-protection baseline](Branch-protection-baseline).
 
 ```bash
 safo protection --repo OWNER/NAME [--agent-login AGENT]      # exit 0, 1 or 2
