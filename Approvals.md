@@ -1,4 +1,4 @@
-> Generated from docs/approvals.md at ef99364. Edit the repository file, not the wiki.
+> Generated from docs/approvals.md at 4de993c. Edit the repository file, not the wiki.
 
 # Approval issues
 

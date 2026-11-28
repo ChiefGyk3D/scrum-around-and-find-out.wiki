@@ -1,4 +1,4 @@
-> Generated from docs/home.md at ef99364. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 4de993c. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -18,6 +18,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Impacted tests](Impacted-tests): `scripts/impacted-tests.py`, which changed files map to which tests for a targeted run, and when it says run the full suite. CI stays the judge.
 - [safo-ship](Ship): the tested merge watcher: pins the head, waits for `CI green` and every required check, checks review threads, merges that commit.
 - [safo-threads](Threads): list the open review threads of a pull request and reply to and resolve them from a strict dispositions file.
+- [safo-protect-threads](Protect-threads): turns on required conversation resolution on a default branch with one GraphQL field, dry run first, read back after.
 - [No hidden work](No-hidden-work): the hard rule: an issue and a board card before any work starts, and how it is enforced.
 - [Threat model before build](Threat-model): an AI-facing issue names its threat model, or says why none applies, and how the file itself is checked.
 - [SAFO threat model](Safo-threat-model): the threat model of SAFO as a whole: assets, actors, trust boundaries, 25 ranked risks, a mitigation and a verification for each, and what SAFO does not guarantee.
