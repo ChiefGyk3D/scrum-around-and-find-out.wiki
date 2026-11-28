@@ -1,4 +1,4 @@
-> Generated from docs/limits.md at 4de993c. Edit the repository file, not the wiki.
+> Generated from docs/limits.md at 0779be4. Edit the repository file, not the wiki.
 
 # Limits
 
