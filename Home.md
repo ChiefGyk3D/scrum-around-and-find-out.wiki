@@ -1,4 +1,4 @@
-> Generated from docs/home.md at cb44a00. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 8210229. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -51,6 +51,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Local LLM](Local-llm): what a local model is good and bad at, and the guard that keeps it from evicting a resident model.
 - [Local drafts](Local-draft): `safo-draft`, local-first drafts of issues, pull requests and comments, checked in code before filing, and short digests of CI logs and board drift.
 - [Local LLM evaluation](Local-eval): how well the local models do on the work SAFO routes to them, scored by code only, and the routing table.
+- [Testing model clients](Testing-model-clients): test model clients against hostile replies without a real model or external network access.
 - [Brief scan](Brief-scan): `safo-brief-scan`, a standalone check that scans a brief or report for credentials and private data before it leaves the machine.
 - [safo-remerge](Remerge): merge `origin/main` into a branch, keep both sides of changelog, home and README list conflicts, hand anything else to an agent.
 - [Runner-first](Runner-first): `safo-runner-check`, which keeps heavy work on a public repo for the runner and prints the ra-remote command.

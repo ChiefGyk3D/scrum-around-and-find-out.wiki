@@ -44,6 +44,7 @@
 - [Local LLM](Local-llm)
 - [Local-first drafts and digests (\`safo-draft\`)](Local-draft)
 - [Local LLM evaluation](Local-eval)
+- [Testing model clients with hostile replies](Testing-model-clients)
 - [Brief secret scan (\`safo-brief-scan\`)](Brief-scan)
 - [safo-remerge](Remerge)
 - [Runner-first briefs](Runner-first)
