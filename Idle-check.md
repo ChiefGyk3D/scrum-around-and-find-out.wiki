@@ -1,4 +1,4 @@
-> Generated from docs/idle-check.md at b7357e4. Edit the repository file, not the wiki.
+> Generated from docs/idle-check.md at 8f31404. Edit the repository file, not the wiki.
 
 # `safo-idle-check`: the never-idle Stop hook (#578)
 
