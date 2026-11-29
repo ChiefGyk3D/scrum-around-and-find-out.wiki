@@ -1,4 +1,4 @@
-> Generated from docs/done-means-verified.md at ed43f62. Edit the repository file, not the wiki.
+> Generated from docs/done-means-verified.md at d338987. Edit the repository file, not the wiki.
 
 # Done means verified
 
