@@ -1,4 +1,4 @@
-> Generated from docs/gemini-broker-threat-model.md at e506592. Edit the repository file, not the wiki.
+> Generated from docs/gemini-broker-threat-model.md at 83f6e08. Edit the repository file, not the wiki.
 
 # Gemini broker: threat model
 
