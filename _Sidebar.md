@@ -53,6 +53,7 @@
 - [Brief secret scan (\`safo-brief-scan\`)](Brief-scan)
 - [safo-remerge](Remerge)
 - [Runner-first briefs](Runner-first)
+- [Heavy-work offload: \`safo-suite\`](Heavy-offload)
 - [The shared GitHub API budget (\`ghw\`, \`safo-ratebudget\`)](Ratebudget)
 - [safo-cards](Cards)
 - [Kind for a board's open cards, and write controls for reconcile](Board-kind)

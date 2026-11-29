@@ -1,4 +1,4 @@
-> Generated from docs/board-yaml.md at 86088e1. Edit the repository file, not the wiki.
+> Generated from docs/board-yaml.md at ed43f62. Edit the repository file, not the wiki.
 
 # board.yaml reference
 
@@ -6,7 +6,7 @@
 `safo` validates it before it makes any request, and every error names the offending key, for example
 `board.yaml: fields[0].options[2].color: 'TEAL' is not one of GRAY, BLUE, GREEN, YELLOW, ORANGE, RED, PINK, PURPLE`.
 The file is loaded with a custom YAML loader that refuses hostile inputs. A complete worked file is
-[examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/86088e10df6efc7872c7dbcb6d1d46710e6bfcf8/examples/renegade-penguin.yaml).
+[examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/ed43f620181112c5307decfff3e9d914bfc6860a/examples/renegade-penguin.yaml).
 
 Quote any option name YAML might read as something else. `No`, `yes`, `on`, `off` become booleans and `1.0`
 becomes a number; `safo` refuses them with the key path rather than guessing.
