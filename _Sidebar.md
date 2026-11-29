@@ -16,6 +16,7 @@
 - [Threat model before build](Threat-model)
 - [SAFO threat model](Safo-threat-model)
 - [Untrusted text paths to models](Untrusted-model-paths)
+- [Untrusted-data canaries](Untrusted-data-canaries)
 - [Gemini](Gemini)
 - [Decode-to-execution guard: flow design](Decode-guard-flow)
 - [Gemini keys](Gemini-keys)

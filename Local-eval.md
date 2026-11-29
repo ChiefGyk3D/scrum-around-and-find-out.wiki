@@ -1,4 +1,4 @@
-> Generated from docs/local-eval.md at 8f31404. Edit the repository file, not the wiki.
+> Generated from docs/local-eval.md at aa98f69. Edit the repository file, not the wiki.
 
 # Local LLM evaluation
 

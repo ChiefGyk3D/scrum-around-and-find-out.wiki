@@ -1,4 +1,4 @@
-> Generated from docs/file.md at 8f31404. Edit the repository file, not the wiki.
+> Generated from docs/file.md at aa98f69. Edit the repository file, not the wiki.
 
 # The idea gate and the cross-project line (`safo-file`)
 
