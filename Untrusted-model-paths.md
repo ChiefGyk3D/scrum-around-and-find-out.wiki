@@ -1,4 +1,4 @@
-> Generated from docs/untrusted-model-paths.md at e52c01e. Edit the repository file, not the wiki.
+> Generated from docs/untrusted-model-paths.md at 8883038. Edit the repository file, not the wiki.
 
 # Untrusted text paths to models
 
