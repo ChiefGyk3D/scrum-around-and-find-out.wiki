@@ -1,4 +1,4 @@
-> Generated from docs/testing-model-clients.md at b5dd3ed. Edit the repository file, not the wiki.
+> Generated from docs/testing-model-clients.md at dff82b3. Edit the repository file, not the wiki.
 
 # Testing model clients with hostile replies
 
