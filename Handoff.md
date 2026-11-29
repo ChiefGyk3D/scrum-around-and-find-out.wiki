@@ -1,4 +1,4 @@
-> Generated from docs/handoff.md at aa98f69. Edit the repository file, not the wiki.
+> Generated from docs/handoff.md at e506592. Edit the repository file, not the wiki.
 
 # Handoff
 
