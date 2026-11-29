@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 83f6e08. Edit the repository file, not the wiki.
+> Generated from docs/home.md at e52c01e. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -23,6 +23,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Threat model before build](Threat-model): an AI-facing issue names its threat model, or says why none applies, and how the file itself is checked.
 - [SAFO threat model](Safo-threat-model): the threat model of SAFO as a whole: assets, actors, trust boundaries, 25 ranked risks, a mitigation and a verification for each, and what SAFO does not guarantee.
 - [Untrusted model paths](Untrusted-model-paths): every path that sends text to a model, with its inputs, outputs, privileges, guards and open gaps.
+- [Agent sandbox policy](Agent-sandbox-policy): sandbox mode, network, secrets and external-write rules per agent role.
 - [Untrusted-data canaries](Untrusted-data-canaries): the data block, per-call canary and counts-only events log for text that reaches a model.
 - [Gemini](Gemini): the free-only provider for public material, and the approval gate on every paid call.
 - [Decode-to-execution guard flow design](Decode-guard-flow): the proposed flow-based replacement for the decode-and-sink heuristic, with architecture choices, measurement gates, adversarial tests, and a staged rollout.
