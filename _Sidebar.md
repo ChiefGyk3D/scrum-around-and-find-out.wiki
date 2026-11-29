@@ -27,6 +27,7 @@
 - [safo hooks](Hooks)
 - [safo-rmguard: guard the shared dev directories against deletes, truncation and moves](Rmguard)
 - [\`safo-idle-check\`: the never-idle Stop hook (#578)](Idle-check)
+- [Idle policy](Idle-policy)
 - [Shared read-only venv (\`safo-shared-venv\`)](Shared-venv)
 - [safo-codex-run: repository checks](Codex-run)
 - [The orchestrator: the lead never waits](Orchestrator)

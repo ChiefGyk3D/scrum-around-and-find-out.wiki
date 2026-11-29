@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 8210229. Edit the repository file, not the wiki.
+> Generated from docs/home.md at b7357e4. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -34,6 +34,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
 - [safo-rmguard](Rmguard): the Bash hook that blocks wildcard and parent deletes in shared dev directories.
 - [safo-idle-check](Idle-check): the Stop hook that blocks the end of a turn while workers are under the floor and ready work exists.
+- [Idle policy](Idle-policy): the `safo ready` source, idle rule, debounce and owner-controlled block rollout.
 - [safo-shared-venv](Shared-venv): one read-only, hash-locked venv per lockfile shared by every agent, built once under a lock, with its trust boundary.
 - [safo-codex-run repository checks](Codex-run): what the wrapper checks in a worktree before codex starts, and the residual risk it does not close.
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
