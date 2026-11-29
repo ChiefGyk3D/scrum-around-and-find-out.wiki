@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 39f28cd. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 08c13fd. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -27,6 +27,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Untrusted-data canaries](Untrusted-data-canaries): the data block, per-call canary and counts-only events log for text that reaches a model.
 - [Gemini](Gemini): the free-only provider for public material, and the approval gate on every paid call.
 - [Decode-to-execution guard flow design](Decode-guard-flow): the proposed flow-based replacement for the decode-and-sink heuristic, with architecture choices, measurement gates, adversarial tests, and a staged rollout.
+- [Guard command capture](Guard-capture): the off-by-default, redacted, local-only stage-0 command corpus and its count and wipe commands.
 - [Gemini keys](Gemini-keys): enrolling, rotating, backing up and revoking the security keys that sign paid approvals.
 - [Gemini enrollment](Gemini-enrollment): the maintainer runbook: enroll hardware keys, test a second device, make a release key, build the root-owned signer lines, rotate and revoke; plus a read-only preflight.
 - [Gemini passkeys](Gemini-passkeys): the opt-in passkey tier: real ES256 and EdDSA verification (optional `safo[passkeys]` extra); enrollment and approval wiring not built.

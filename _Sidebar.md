@@ -20,6 +20,7 @@
 - [Untrusted-data canaries](Untrusted-data-canaries)
 - [Gemini](Gemini)
 - [Decode-to-execution guard: flow design](Decode-guard-flow)
+- [Guard command capture](Guard-capture)
 - [Gemini keys](Gemini-keys)
 - [Gemini enrollment runbook (maintainer side, #263)](Gemini-enrollment)
 - [Gemini passkeys (assurance Tier 2): opt-in, hardware keys recommended](Gemini-passkeys)
