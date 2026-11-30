@@ -1,4 +1,4 @@
-> Generated from docs/ship.md at 17daa73. Edit the repository file, not the wiki.
+> Generated from docs/ship.md at 42f9014. Edit the repository file, not the wiki.
 
 # safo-ship: the merge watcher
 
@@ -230,7 +230,7 @@ after the thread check with a `NOTICE`, and the race above is a known, accepted 
 number, or on a 40-hex commit that is the head of exactly one open pull request (the sha is pinned), and prints one line
 (`GREEN owner/name#N head=...`, or the result word of the table above). Same exit codes (0, 1, 4, 5, 7).
 
-The issue asked for a `safo wait-ci` subcommand. Adding a `safo` subcommand needs a one-line edit of the guard's
+The issue asked for a `wait-ci` subcommand of `safo`. Adding a `safo` subcommand needs a one-line edit of the guard's
 `TOP_LEVEL_COMMANDS` tuple, which is guard code, so it is left to a follow-up that needs the owner's explicit OK. The
 separate `safo-wait-ci` entry point delivers the behavior meanwhile.
 
