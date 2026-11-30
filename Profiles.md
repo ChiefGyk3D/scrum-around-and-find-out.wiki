@@ -1,4 +1,4 @@
-> Generated from docs/profiles.md at 22c0d65. Edit the repository file, not the wiki.
+> Generated from docs/profiles.md at 6693f44. Edit the repository file, not the wiki.
 
 # Agent profiles
 

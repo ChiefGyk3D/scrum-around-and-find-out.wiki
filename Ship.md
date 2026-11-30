@@ -1,4 +1,4 @@
-> Generated from docs/ship.md at 22c0d65. Edit the repository file, not the wiki.
+> Generated from docs/ship.md at 6693f44. Edit the repository file, not the wiki.
 
 # safo-ship: the merge watcher
 
@@ -120,6 +120,11 @@ A `run:` text is accepted only when every line is one of these, and the offendin
 - an exact command name listed with `--gate-command NAME` (repeatable, for example `make` or `pytest`), then plain
   literal arguments. No file is derived from such a command, so `--gate-command` is refused (usage error, exit 2) unless at
   least one `--protect-path` is given too: protect the inputs of every listed command.
+
+Gate shape: a step made of the line forms above passes; `set` lines are among them (`set -euo pipefail`, one safety
+group per line). Quotes, `$` variables, pipes and redirections (for example `echo "$RESULTS"`) are refused everywhere,
+also in scripts the step runs and in `--gate-command` arguments, so a gate that needs them stops for a human merge.
+The refusal names the line; the way out is plain literal commands in that step.
 
 A line may use only letters, digits, `.`, `_`, `/`, `=`, `:`, `@`, `,`, `+`, `-` and spaces. So there are no quotes,
 variables, `${{ }}` expressions, pipes, lists (`;`, `&&`, `||`), background jobs, redirections, subshells, command
