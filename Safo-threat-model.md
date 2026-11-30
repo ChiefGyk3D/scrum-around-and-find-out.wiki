@@ -1,4 +1,4 @@
-> Generated from docs/safo-threat-model.md at 42f9014. Edit the repository file, not the wiki.
+> Generated from docs/safo-threat-model.md at f98713c. Edit the repository file, not the wiki.
 
 # SAFO threat model
 
