@@ -54,6 +54,7 @@
 - [safo-remerge](Remerge)
 - [Runner-first briefs](Runner-first)
 - [Heavy-work offload: \`safo-suite\`](Heavy-offload)
+- [Pre-clone check (git-bouncer wrapper)](Precheck)
 - [The shared GitHub API budget (\`ghw\`, \`safo-ratebudget\`)](Ratebudget)
 - [safo-cards](Cards)
 - [Kind for a board's open cards, and write controls for reconcile](Board-kind)

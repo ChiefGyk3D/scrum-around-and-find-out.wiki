@@ -1,4 +1,4 @@
-> Generated from docs/home.md at d338987. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 047cee0. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -61,6 +61,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [safo-remerge](Remerge): merge `origin/main` into a branch, keep both sides of changelog, home and README list conflicts, hand anything else to an agent.
 - [Runner-first](Runner-first): `safo-runner-check`, which keeps heavy work on a public repo for the runner and prints the ra-remote command.
 - [Heavy-work offload](Heavy-offload): `safo-suite`, run a heavy command for a worktree on a configured target (the runner today, a pool later), optional, with one explicit local fallback.
+- [Pre-clone check](Precheck): a git-bouncer wrapper that clones only the commit it attested and refuses on anything but a clean pass, off by default.
 - [Shared GitHub API budget and card edits](Ratebudget): `ghw`, `safo-ratebudget` and `safo-card`: one budget view for every session, one REST call per card edit.
 - [safo-cards](Cards): sets Kind, Epic and Effort (with Area and Priority defaults) on cards from a table at issue creation, REST only, read back after every write.
 - [Kind for open cards and a reconcile write cap](Board-kind): `safo kind` writes Kind from rules and an approved map; `reconcile --max-writes` stops cleanly.
