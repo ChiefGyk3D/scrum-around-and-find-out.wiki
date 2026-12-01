@@ -1,4 +1,4 @@
-> Generated from docs/no-hidden-work.md at ab4c6ec. Edit the repository file, not the wiki.
+> Generated from docs/no-hidden-work.md at a420d55. Edit the repository file, not the wiki.
 
 # No hidden work
 

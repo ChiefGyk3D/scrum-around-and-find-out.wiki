@@ -1,4 +1,4 @@
-> Generated from docs/brief-scan.md at ab4c6ec. Edit the repository file, not the wiki.
+> Generated from docs/brief-scan.md at a420d55. Edit the repository file, not the wiki.
 
 # Brief secret scan (`safo-brief-scan`)
 
