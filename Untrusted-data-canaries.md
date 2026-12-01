@@ -1,4 +1,4 @@
-> Generated from docs/untrusted-data-canaries.md at a420d55. Edit the repository file, not the wiki.
+> Generated from docs/untrusted-data-canaries.md at 3e6d089. Edit the repository file, not the wiki.
 
 # Untrusted-data canaries
 
