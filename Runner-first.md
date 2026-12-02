@@ -1,4 +1,4 @@
-> Generated from docs/runner-first.md at 22227a1. Edit the repository file, not the wiki.
+> Generated from docs/runner-first.md at 33866d7. Edit the repository file, not the wiki.
 
 # Runner-first briefs
 
