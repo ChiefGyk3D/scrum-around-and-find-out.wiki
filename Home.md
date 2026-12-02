@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 36c1f85. Edit the repository file, not the wiki.
+> Generated from docs/home.md at af54d68. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -15,6 +15,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Spend report](Spend-report): `safo spend`, the weekly weighted token-spend report and stored baseline every token-savings change is measured by.
 - [Port ledger](Port-ledger): one row per SAFO item with its port decision for the portable edition: ported, port as configurable, deferred (with its blocking issue), proposed, or not ported and why.
 - [safo-pace](Pace): `safo-pace`, the weekly pace routing mode, its thresholds and what each mode does to routing.
+- [Pace guard](Pace-guard): advisory dispatch warnings based on weekly pace.
 - [Pace routing guard](Pace-route): how weekly pace affects dispatch routing and guard checks.
 - [Digest](Digest): `safo-digest`, run an allow-listed command, save the full output privately and print a small capped digest.
 - [Impacted tests](Impacted-tests): `scripts/impacted-tests.py`, which changed files map to which tests for a targeted run, and when it says run the full suite. CI stays the judge.

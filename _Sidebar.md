@@ -27,6 +27,7 @@
 - [Agent profiles](Profiles)
 - [Spend report](Spend-report)
 - [safo-pace](Pace)
+- [Pace guard](Pace-guard)
 - [Pace routing guard](Pace-route)
 - [safo-codex-run](Codex-run)
 - [Activity](Activity)
