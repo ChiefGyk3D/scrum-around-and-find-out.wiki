@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Why](Why)
+- [Journey](Journey)
 - [Roles](Roles)
 - [Adoption](Adoption)
 - [Prerequisites](Prerequisites)
