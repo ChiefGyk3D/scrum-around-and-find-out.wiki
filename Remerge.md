@@ -1,4 +1,4 @@
-> Generated from docs/remerge.md at af54d68. Edit the repository file, not the wiki.
+> Generated from docs/remerge.md at f584489. Edit the repository file, not the wiki.
 
 # safo-remerge
 
