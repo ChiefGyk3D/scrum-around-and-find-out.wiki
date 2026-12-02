@@ -1,4 +1,4 @@
-> Generated from docs/lessons.md at 9e1e070. Edit the repository file, not the wiki.
+> Generated from docs/lessons.md at 28caaf8. Edit the repository file, not the wiki.
 
 # Lessons
 
@@ -276,6 +276,8 @@ the rule is broken.
 - **Evidence.** The default model offered only the standard access tier; the plugin's `task` takes no `-c` setting.
 - **Rule now.** Run security and adversarial reviews with `codex exec` directly, on a model that offers the tier, with
   `< /dev/null` so a backgrounded run does not wait on stdin and exit with an empty review. See [Plugins](Plugins).
+- **Read-only runs (2026-12-02).** Include `--ephemeral`: the owner verified that a Daybreak run with `-s read-only`
+  initializes with it; without it, the in-process app-server client fails on a read-only file system.
 
 ### ChatGPT authors public-facing language and the local model's steering text; Claude integrates and measures (2026-10-20)
 
