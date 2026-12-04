@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at ba24646. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at 205bdd1. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -222,14 +222,16 @@ program that holds the log open, or writes to it, while SAFO appends is writing 
 silently lost**, with no error on either side. Edit or inspect it only while no `safo` command is running, and reopen the
 file afterwards. A line longer than 16 KiB is not a record: it is refused on read and on append, naming the line.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/ba246461f3f03d5bc746180bde768403728dde0e/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/205bdd12f194ebc94337cb1189b5abaa1ba635e6/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 
 A rule that the lead has to remember is a rule that gets forgotten when the day is busy, so `safo hooks` makes Claude Code
-enforce the routing rules in `agents.yaml` instead. `safo hooks install` adds two hooks to a Claude Code `settings.json`,
-keeps the ones already there and is safe to run again. A session-start probe asks each local LLM endpoint what is loaded and
-tells the session whether it is reachable. A guard runs before every Agent dispatch and checks the brief:
+enforce the routing rules in `agents.yaml` instead. `safo hooks install` adds three entries to a Claude Code
+`settings.json`, keeps the ones already there and is safe to run again. A session-start probe asks each local LLM
+endpoint what is loaded and tells the session whether it is reachable. A Bash merge hint advises on direct
+`gh pr merge` calls; `safo hooks status` reports `merge hint: installed` or `merge hint: absent`. A guard runs before
+every Agent dispatch and checks the brief:
 
 - An explicit `model` is set.
 - A model that `agents.yaml` marks `approval_required` (Opus, in the shipped file), or a model the guard cannot identify
