@@ -1,12 +1,14 @@
-> Generated from docs/board-yaml.md at 205bdd1. Edit the repository file, not the wiki.
+> Generated from docs/board-yaml.md at 0ccef8f. Edit the repository file, not the wiki.
 
 # board.yaml reference
+
+SAFO resolves the board in order from `--board`, `$SAFO_BOARD`, `$SAFO_PROJECT_URL`, then `./board.yaml`. If `./board.yaml` is missing or cannot be read, the error shows this lookup order and suggests passing `$HOME/.config/safo/board.yaml` with `--board` if that file exists. A readable but invalid `board.yaml` keeps its own validation error.
 
 `board.yaml` describes one GitHub Project (v2) and the repositories whose issues and pull requests belong on it.
 `safo` validates it before it makes any request, and every error names the offending key, for example
 `board.yaml: fields[0].options[2].color: 'TEAL' is not one of GRAY, BLUE, GREEN, YELLOW, ORANGE, RED, PINK, PURPLE`.
 The file is loaded with a custom YAML loader that refuses hostile inputs. A complete worked file is
-[examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/205bdd12f194ebc94337cb1189b5abaa1ba635e6/examples/renegade-penguin.yaml).
+[examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/0ccef8f68877913152dd23122d28dd60cabc1086/examples/renegade-penguin.yaml).
 
 Quote any option name YAML might read as something else. `No`, `yes`, `on`, `off` become booleans and `1.0`
 becomes a number; `safo` refuses them with the key path rather than guessing.

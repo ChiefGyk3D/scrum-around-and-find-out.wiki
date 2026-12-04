@@ -1,4 +1,4 @@
-> Generated from docs/local-llm.md at 205bdd1. Edit the repository file, not the wiki.
+> Generated from docs/local-llm.md at 0ccef8f. Edit the repository file, not the wiki.
 
 # Local LLM
 
