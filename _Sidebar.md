@@ -34,6 +34,7 @@
 - [Activity](Activity)
 - [Plugins](Plugins)
 - [The orchestrator](Orchestrator)
+- [Sprint plan](Sprint-plan)
 
 **Hooks and guard**
 
