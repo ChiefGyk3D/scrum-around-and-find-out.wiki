@@ -1,4 +1,4 @@
-> Generated from docs/merge.md at 95b8ea1. Edit the repository file, not the wiki.
+> Generated from docs/merge.md at 9f6203f. Edit the repository file, not the wiki.
 
 # safo merge
 
