@@ -1,4 +1,4 @@
-> Generated from docs/protect-threads.md at 26662a5. Edit the repository file, not the wiki.
+> Generated from docs/protect-threads.md at cf9a5bd. Edit the repository file, not the wiki.
 
 # safo-protect-threads
 
