@@ -1,4 +1,4 @@
-> Generated from docs/impacted-tests.md at 333d866. Edit the repository file, not the wiki.
+> Generated from docs/impacted-tests.md at bce1abc. Edit the repository file, not the wiki.
 
 # Impacted tests
 

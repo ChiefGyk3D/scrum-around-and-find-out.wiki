@@ -1,4 +1,4 @@
-> Generated from docs/guard-capture.md at 333d866. Edit the repository file, not the wiki.
+> Generated from docs/guard-capture.md at bce1abc. Edit the repository file, not the wiki.
 
 # Guard command capture
 
