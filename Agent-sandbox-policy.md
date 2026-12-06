@@ -1,4 +1,4 @@
-> Generated from docs/agent-sandbox-policy.md at 050e839. Edit the repository file, not the wiki.
+> Generated from docs/agent-sandbox-policy.md at 5bf6714. Edit the repository file, not the wiki.
 
 # Agent sandbox policy
 
