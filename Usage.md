@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at eec2395. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at 8e451a2. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -15,6 +15,19 @@ safo local report                   # how often briefs and sessions really used 
 safo hooks install                  # make Claude Code enforce the routing rules (warn mode first)
 safo hooks status                   # the guard mode and what it has logged
 ```
+
+## Approve a gated model
+
+In key mode, a denied dispatch names a challenge ID. After [setting up a hardware key](Key-approval-apply), use a terminal:
+
+```sh
+safo approve --list
+safo approve CHALLENGE_ID
+```
+
+The list shows the ID, model, digest prefix and age. The confirmation shows the excerpt and issue; compare the digest
+prefix with the denial, confirm, type a reason at the prompt, then enter the PIN and touch the key. The approval lasts
+up to 15 minutes and permits one matching dispatch of the exact brief. Token mode uses the existing token instead.
 
 ## What stays on your machine
 
@@ -222,7 +235,7 @@ program that holds the log open, or writes to it, while SAFO appends is writing 
 silently lost**, with no error on either side. Edit or inspect it only while no `safo` command is running, and reopen the
 file afterwards. A line longer than 16 KiB is not a record: it is refused on read and on append, naming the line.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/eec2395850134217970f7a86ee7a7918e872b7cc/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/8e451a220ed020347f5f7d9c465f820d75f3795b/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 

@@ -1,4 +1,4 @@
-> Generated from docs/agents-status.md at eec2395. Edit the repository file, not the wiki.
+> Generated from docs/agents-status.md at 8e451a2. Edit the repository file, not the wiki.
 
 # agents-status
 
@@ -36,3 +36,5 @@ safo --board board.yaml agents-status --no-guard # without the routing-guard cou
 
 On a laptop `safo` uses `gh auth token` (the active account, or `--gh-user NAME`). The token needs the `project` scope:
 `gh auth refresh -s project`. Nothing is written anywhere.
+
+The dispatch guard accepts configured key and token approval methods for gated models.

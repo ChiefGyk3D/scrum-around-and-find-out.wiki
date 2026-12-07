@@ -1,4 +1,4 @@
-> Generated from docs/cards.md at eec2395. Edit the repository file, not the wiki.
+> Generated from docs/cards.md at 8e451a2. Edit the repository file, not the wiki.
 
 # safo-cards
 
