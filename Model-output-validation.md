@@ -1,4 +1,4 @@
-> Generated from docs/model-output-validation.md at 8e451a2. Edit the repository file, not the wiki.
+> Generated from docs/model-output-validation.md at 9d6b8a6. Edit the repository file, not the wiki.
 
 # Model output validation
 
