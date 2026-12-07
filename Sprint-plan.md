@@ -1,4 +1,4 @@
-> Generated from docs/sprint-plan.md at 9904040. Edit the repository file, not the wiki.
+> Generated from docs/sprint-plan.md at eec2395. Edit the repository file, not the wiki.
 
 # Sprint planning metadata
 

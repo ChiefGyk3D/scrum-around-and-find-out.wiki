@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at 9904040. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at eec2395. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -222,7 +222,7 @@ program that holds the log open, or writes to it, while SAFO appends is writing 
 silently lost**, with no error on either side. Edit or inspect it only while no `safo` command is running, and reopen the
 file afterwards. A line longer than 16 KiB is not a record: it is refused on read and on append, naming the line.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/990404031eda25d2bd637e0ea4cabee9bb3894c5/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/eec2395850134217970f7a86ee7a7918e872b7cc/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 
@@ -237,8 +237,8 @@ every Agent dispatch and checks the brief:
 - A model that `agents.yaml` marks `approval_required` (Opus, in the shipped file), or a model the guard cannot identify
   (`inherit`, an unrecognised name), comes with the approval token from the
   `hooks` section of `agents.yaml` in the brief, which the maintainer adds only after saying yes.
-- While the local LLM was reachable at session start, the brief names a local step (`safo local run` or `llm-local`) or
-  says `local-llm: n/a - <reason>`.
+- A brief names a local step or gives a reason for none. During a fresh confirmed outage, text classes require
+  `local-llm: n/a - outage` and a timezone-aware ISO 8601 timestamp; code work still needs a reason. Unknown or stale probe state stands down this rule and grants no outage exception.
 - The brief has a line of its own, `issue: owner/repo#123` (or a Jira-style `issue: KEY-123`), naming an issue that exists and
   is open. No hidden work: file the issue and put it on the board first ([No hidden work](No-hidden-work)).
 

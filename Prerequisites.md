@@ -1,4 +1,4 @@
-> Generated from docs/prerequisites.md at 9904040. Edit the repository file, not the wiki.
+> Generated from docs/prerequisites.md at eec2395. Edit the repository file, not the wiki.
 
 # Prerequisites
 
