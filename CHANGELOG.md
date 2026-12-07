@@ -1,4 +1,4 @@
-> Generated from docs/CHANGELOG.md at 9d6b8a6. Edit the repository file, not the wiki.
+> Generated from docs/CHANGELOG.md at effef61. Edit the repository file, not the wiki.
 
 - Accept private primary-group writable log directories while rejecting unsafe entries.
 - Recognize older local usage records, including calls without a status, while preserving counts-only reporting.
