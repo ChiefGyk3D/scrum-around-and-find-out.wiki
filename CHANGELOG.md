@@ -1,4 +1,4 @@
-> Generated from docs/CHANGELOG.md at 0459293. Edit the repository file, not the wiki.
+> Generated from docs/CHANGELOG.md at 1ceed8b. Edit the repository file, not the wiki.
 
 - Accept private primary-group writable log directories while rejecting unsafe entries.
 - Recognize older local usage records, including calls without a status, while preserving counts-only reporting.
@@ -16,3 +16,4 @@
 - Key approvals use terminal-confirmed challenges bound to the exact dispatch brief.
 - The dispatch guard can consume a single-use signed model approval and records the approval method.
 - Deny malformed dispatch events when the approval configuration read times out.
+- Resolve approval challenge prefixes before checking the signing key, preserving guidance for ambiguous or missing challenges.
