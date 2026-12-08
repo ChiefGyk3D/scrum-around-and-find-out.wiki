@@ -1,4 +1,4 @@
-> Generated from docs/CHANGELOG.md at 27afc2a. Edit the repository file, not the wiki.
+> Generated from docs/CHANGELOG.md at 34cc262. Edit the repository file, not the wiki.
 
 - Accept private primary-group writable log directories while rejecting unsafe entries.
 - Correct CLI routing for the key gate probe.
