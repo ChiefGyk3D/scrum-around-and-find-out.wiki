@@ -1,4 +1,4 @@
-> Generated from docs/CHANGELOG.md at 7a0a33b. Edit the repository file, not the wiki.
+> Generated from docs/CHANGELOG.md at 475ef1d. Edit the repository file, not the wiki.
 
 - Check the exact key update command for passwordless sudo and reset the root script environment (#941).
 - Refuse key management changes when either trust path has unsafe components.

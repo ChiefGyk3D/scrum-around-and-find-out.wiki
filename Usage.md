@@ -1,4 +1,4 @@
-> Generated from docs/usage.md at 7a0a33b. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at 475ef1d. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
@@ -23,6 +23,7 @@ In key mode, a denied dispatch names a challenge ID. After [setting up a hardwar
 ```sh
 safo approve --list
 safo approve CHALLENGE_ID
+safo approve doctor
 safo approve keys list
 safo approve keys add --label replacement
 safo approve keys add --check replacement
@@ -244,7 +245,7 @@ program that holds the log open, or writes to it, while SAFO appends is writing 
 silently lost**, with no error on either side. Edit or inspect it only while no `safo` command is running, and reopen the
 file afterwards. A line longer than 16 KiB is not a record: it is refused on read and on append, naming the line.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/7a0a33b9e2ce1950fae0935cc8b6460ab8000ad4/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/475ef1def6e8ae6e770184bdf5c9db9111e9a44f/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 
@@ -282,4 +283,10 @@ systems fall back to a terminal; Windows uses PowerShell on a best-effort basis.
 
 For key management, use `--print-script` to review without applying. The command displays the script for terminal confirmation and passes it directly to sudo in memory. It locks the update, verifies a backup, replaces the trust file atomically and checks the result after sudo exits. See [key management](Wiki-key-management) for labels and lockout recovery.
 
-Key changes rely on the sudo password and typed confirmation; the hardware key does not protect these changes. A program running as you with passwordless sudo or a live sudo ticket on the same terminal can already do anything as root. The commands refuse passwordless sudo unless you explicitly accept it and type the required phrase. The preflight tests the same shell command used for the update, with empty input. The update script resets its command search path and shell environment before running tools. If no key is held, use the token method when policy permits, or make a root edit following the [recovery guide](Key-approval-apply).
+Key changes rely on the sudo password and typed confirmation; the hardware key does not protect these changes. A program running as you with passwordless sudo or a live sudo ticket on the same terminal can already do anything as root. The commands refuse passwordless sudo unless you explicitly accept it and type the required phrase. The preflight tests the same shell command used for the update, with empty input. The update script resets its command search path and shell environment before running tools. If no key is held, use the token method when policy permits, or make a root edit following the [recovery guide](Key-approval-recovery).
+
+Run `safo approve doctor` to inspect key readiness, policy, recovery guidance and the sudo preflight without changing key files. Warnings do not change its exit status; failures return nonzero.
+
+## Recovery
+
+See the [recovery guide](Key-approval-recovery) for lost or unavailable keys.

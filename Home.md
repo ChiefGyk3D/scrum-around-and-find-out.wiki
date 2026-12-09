@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 7a0a33b. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 475ef1d. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -47,6 +47,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Key approval](Key-approval): approval for gated model tiers.
 - [Key approval rollout](Key-approval-apply): applying the policy.
 - [Key management](Wiki-key-management): enrolling, revoking and recovering hardware keys.
+- [Key approval recovery](Key-approval-recovery): lost keys and recovery.
 - [Changelog](CHANGELOG): changes by release.
 - [safo-shared-venv](Shared-venv): one read-only, hash-locked venv per lockfile shared by every agent, built once under a lock, with its trust boundary.
 - [safo-codex-run repository checks](Codex-run): what the wrapper checks in a worktree before codex starts, and the residual risk it does not close.
