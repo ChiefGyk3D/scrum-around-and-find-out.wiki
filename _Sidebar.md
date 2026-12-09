@@ -44,6 +44,7 @@
 - [Idle policy](Idle-policy)
 - [Key approval](Key-approval)
 - [Key approval rollout](Key-approval-apply)
+- [Key management](Wiki-key-management)
 - [Changelog](CHANGELOG)
 - [Guard command capture](Guard-capture)
 - [Decode guard flow design](Decode-guard-flow)

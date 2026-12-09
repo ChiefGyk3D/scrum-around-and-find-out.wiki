@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 766b6f5. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 7a0a33b. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -46,6 +46,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Idle policy](Idle-policy): the `safo ready` source, idle rule, debounce and owner-controlled block rollout.
 - [Key approval](Key-approval): approval for gated model tiers.
 - [Key approval rollout](Key-approval-apply): applying the policy.
+- [Key management](Wiki-key-management): enrolling, revoking and recovering hardware keys.
 - [Changelog](CHANGELOG): changes by release.
 - [safo-shared-venv](Shared-venv): one read-only, hash-locked venv per lockfile shared by every agent, built once under a lock, with its trust boundary.
 - [safo-codex-run repository checks](Codex-run): what the wrapper checks in a worktree before codex starts, and the residual risk it does not close.
@@ -87,3 +88,5 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 
 The source of these pages is the `docs/` directory of the repository. The wiki is a generated mirror: edit the
 files, not the wiki.
+
+- Model approval key listings enrollment and revocation are available with `safo approve keys list` `safo approve keys add` and `safo approve keys revoke` and `safo approve keys remove`; see [usage](Usage).
