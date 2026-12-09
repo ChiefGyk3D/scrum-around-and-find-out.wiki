@@ -1,5 +1,7 @@
-> Generated from docs/CHANGELOG.md at 34cc262. Edit the repository file, not the wiki.
+> Generated from docs/CHANGELOG.md at c430060. Edit the repository file, not the wiki.
 
+- Clarify dialog selection when terminal streams have no controlling terminal.
+- Refuse empty or whitespace-only key approval dialog answers.
 - Accept private primary-group writable log directories while rejecting unsafe entries.
 - Correct CLI routing for the key gate probe.
 - Recognize older local usage records, including calls without a status, while preserving counts-only reporting.
