@@ -1,4 +1,4 @@
-> Generated from docs/CHANGELOG.md at c430060. Edit the repository file, not the wiki.
+> Generated from docs/CHANGELOG.md at d1b646e. Edit the repository file, not the wiki.
 
 - Clarify dialog selection when terminal streams have no controlling terminal.
 - Refuse empty or whitespace-only key approval dialog answers.
