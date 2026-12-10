@@ -1,4 +1,4 @@
-> Generated from docs/home.md at a154110. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 1e7ed3f. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -44,6 +44,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [safo-rmguard](Rmguard): the Bash hook that blocks wildcard and parent deletes in shared dev directories.
 - [safo-idle-check](Idle-check): the Stop hook that blocks the end of a turn while workers are under the floor and ready work exists.
 - [Idle policy](Idle-policy): the `safo ready` source, idle rule, debounce and owner-controlled block rollout.
+- [Approval broker](Approval-broker): proposed root-owned approval boundary.
 - [Key approval](Key-approval): approval for gated model tiers.
 - [Key approval rollout](Key-approval-apply): applying the policy.
 - [Key management](Wiki-key-management): enrolling, revoking and recovering hardware keys.
