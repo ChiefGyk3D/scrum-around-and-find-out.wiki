@@ -1,4 +1,4 @@
-> Generated from docs/key-approval-recovery.md at 46e637c. Edit the repository file, not the wiki.
+> Generated from docs/key-approval-recovery.md at 27ecc02. Edit the repository file, not the wiki.
 
 # Recover model approval access
 
