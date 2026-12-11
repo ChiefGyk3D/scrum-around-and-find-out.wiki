@@ -1,9 +1,9 @@
-> Generated from docs/usage.md at 1e7ed3f. Edit the repository file, not the wiki.
+> Generated from docs/usage.md at daae6e0. Edit the repository file, not the wiki.
 
 # Usage, routing and outcomes
 
 
-The phrase `use the weaker token method` and the terminal requirement are accident rails: a program running as you can supply them through a pseudo-terminal. Until the root policy floor is applied, a program running as you can switch the method by editing the method line in a file the owner account can write. The root-owned policy floor is the barrier against weakening dispatch approval; key changes rely on the sudo password. A reviewed policy command is tracked in SAFO issue 973.
+The phrase `use the weaker token method` and the terminal requirement are accident rails: a program running as you can supply them through a pseudo-terminal. Until the root policy floor is applied, a program running as you can switch the method by editing the method line in a file the owner account can write. The root-owned policy floor is the barrier against weakening dispatch approval; key changes rely on the sudo password. Set it with `safo approve policy --floor key`.
 
 ## Guided setup
 
@@ -21,7 +21,7 @@ Enroll the first key in a new roster.
 Enroll a spare on a different physical device.
 Check readiness.
 
-Select a different method later with `safo approve method`. A downgrade from key to token requires the downgrade guard's explicit acceptance and terminal confirmation, and a key policy floor cannot be overridden.
+Select a different method later with `safo approve method`. Its report retains the spare key warning when the enrolled key count is unknown. A downgrade from key to token requires the downgrade guard's explicit acceptance and terminal confirmation, and a key policy floor cannot be overridden.
 
 Rehearsal checklist:
 
@@ -284,7 +284,7 @@ program that holds the log open, or writes to it, while SAFO appends is writing 
 silently lost**, with no error on either side. Edit or inspect it only while no `safo` command is running, and reopen the
 file afterwards. A line longer than 16 KiB is not a record: it is refused on read and on append, naming the line.
 
-The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/1e7ed3f0b820f0a3fa2421c5d0f19799e28cc59c/examples/outcomes-2026-10.jsonl), is one measured day.
+The seed, [examples/outcomes-2026-10.jsonl](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/daae6e0076646282ec3a0994fb633950167068a8/examples/outcomes-2026-10.jsonl), is one measured day.
 
 ## Enforcing routing with hooks
 

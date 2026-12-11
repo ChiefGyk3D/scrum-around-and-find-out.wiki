@@ -1,4 +1,4 @@
-> Generated from docs/threads.md at 1e7ed3f. Edit the repository file, not the wiki.
+> Generated from docs/threads.md at daae6e0. Edit the repository file, not the wiki.
 
 # safo-threads
 

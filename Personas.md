@@ -1,4 +1,4 @@
-> Generated from docs/personas.md at 1e7ed3f. Edit the repository file, not the wiki.
+> Generated from docs/personas.md at daae6e0. Edit the repository file, not the wiki.
 
 # Personas
 
