@@ -1,4 +1,4 @@
-> Generated from docs/lessons.md at daae6e0. Edit the repository file, not the wiki.
+> Generated from docs/lessons.md at f3447ca. Edit the repository file, not the wiki.
 
 # Lessons
 

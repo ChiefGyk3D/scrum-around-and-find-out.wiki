@@ -104,3 +104,4 @@
 - [Lessons](Lessons)
 - [Measurements](Measurements)
 - [Approval broker](Approval-broker)
+- [Approval broker skeleton](Approval-broker-skeleton)
