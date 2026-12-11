@@ -1,4 +1,4 @@
-> Generated from docs/board-yaml.md at 27ecc02. Edit the repository file, not the wiki.
+> Generated from docs/board-yaml.md at 486ea8b. Edit the repository file, not the wiki.
 
 # board.yaml reference
 
@@ -8,7 +8,7 @@ SAFO resolves the board in order from `--board`, `$SAFO_BOARD`, `$SAFO_PROJECT_U
 `safo` validates it before it makes any request, and every error names the offending key, for example
 `board.yaml: fields[0].options[2].color: 'TEAL' is not one of GRAY, BLUE, GREEN, YELLOW, ORANGE, RED, PINK, PURPLE`.
 The file is loaded with a custom YAML loader that refuses hostile inputs. A complete worked file is
-[examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/27ecc0255af9f5a195f84c3750de93458e7797a2/examples/renegade-penguin.yaml).
+[examples/renegade-penguin.yaml](https://github.com/ChiefGyk3D/scrum-around-and-find-out/blob/486ea8bc519eaffc17e1bf0f1cdda2f8d18c6c9d/examples/renegade-penguin.yaml).
 
 Quote any option name YAML might read as something else. `No`, `yes`, `on`, `off` become booleans and `1.0`
 becomes a number; `safo` refuses them with the key path rather than guessing.
@@ -96,6 +96,8 @@ filter is set in a second call. An existing view with another layout is refused;
 | `gate_check_app_id` | `15368` | The app (GitHub App id, an integer from 1 to 2147483647, GraphQL's `Int`) the gate check must be pinned to; `15368` is GitHub Actions. A required check with no source restriction, or tied to another app, can be satisfied by an app other than your CI and is reported by the [branch gate](No-hidden-work#the-branch-gate). Set it to your CI app's id if it is not GitHub Actions. A pin proves the app, not the workflow (every workflow can post as the Actions app), so a pinned check passes with a `NOTE` every time |
 
 The tracking keys `effort_exempt_closed` (default `false`) and `effort_exempt_kinds` (default empty list, at most 20 non-empty option names) skip only the Effort check. Closed issues and closed or merged pull requests qualify when the first key is true; When `effort_exempt_kinds` is non-empty, `kind_field` must name a declared single-select field and each entry must exactly match one of its options. Drafts and cards without content do not qualify as closed.
+
+The tracking key `effort_points` (default `XS=1 S=2 M=3 L=5 XL=8`) maps size letters to story points for a number Effort field: 1 to 20 labels of letters or digits, each worth 1 to 1000 points; `safo card add` uses it (see [no-hidden-work](No-hidden-work)).
 
 ```yaml
 rules:
