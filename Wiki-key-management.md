@@ -1,4 +1,4 @@
-> Generated from docs/wiki-key-management.md at 486ea8b. Edit the repository file, not the wiki.
+> Generated from docs/wiki-key-management.md at 959fdff. Edit the repository file, not the wiki.
 
 # Manage model approval keys
 
