@@ -48,6 +48,7 @@
 - [Key approval recovery](Key-approval-recovery)
 - [Changelog](CHANGELOG)
 - [Guard command capture](Guard-capture)
+- [Guard-fix gate](Guard-fix-gate)
 - [Decode guard flow design](Decode-guard-flow)
 - [Limits](Limits)
 

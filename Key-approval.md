@@ -1,4 +1,4 @@
-> Generated from docs/key-approval.md at 959fdff. Edit the repository file, not the wiki.
+> Generated from docs/key-approval.md at 849df90. Edit the repository file, not the wiki.
 
 # Hardware-key model approval design
 

@@ -1,4 +1,4 @@
-> Generated from docs/port-ledger.md at 959fdff. Edit the repository file, not the wiki.
+> Generated from docs/port-ledger.md at 849df90. Edit the repository file, not the wiki.
 
 # Port ledger: SAFO and the portable edition
 
