@@ -93,6 +93,7 @@
 - [Security findings](Security-findings)
 - [Privacy check](Privacy)
 - [Brief scan](Brief-scan)
+- [Instruction scan](Instruction-scan)
 - [Pre-clone check](Precheck)
 
 **Practice**
