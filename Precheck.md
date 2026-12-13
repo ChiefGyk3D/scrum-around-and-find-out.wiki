@@ -1,4 +1,4 @@
-> Generated from docs/precheck.md at 675a553. Edit the repository file, not the wiki.
+> Generated from docs/precheck.md at f6d3990. Edit the repository file, not the wiki.
 
 # Pre-clone check (git-bouncer wrapper)
 

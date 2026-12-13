@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 675a553. Edit the repository file, not the wiki.
+> Generated from docs/home.md at f6d3990. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -69,6 +69,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Prerequisites](Prerequisites): the tools, plugins, packs and accounts SAFO leans on, with verified minimum versions, and `safo doctor` to check them.
 - [Local LLM](Local-llm): what a local model is good and bad at, and the guard that keeps it from evicting a resident model.
 - [Local drafts](Local-draft): `safo-draft`, local-first drafts of issues, pull requests and comments, checked in code before filing, and short digests of CI logs and board drift.
+- [Coding model benchmark design](Model-benchmark): a proposed coding model evaluation and task inventory.
 - [Local LLM evaluation](Local-eval): how well the local models do on the work SAFO routes to them, scored by code only, and the routing table.
 - [Testing model clients](Testing-model-clients): test model clients against hostile replies without a real model or external network access.
 - [Brief scan](Brief-scan): `safo-brief-scan`, a standalone check that scans a brief or report for credentials and private data before it leaves the machine.
