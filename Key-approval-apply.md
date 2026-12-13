@@ -1,4 +1,4 @@
-> Generated from docs/key-approval-apply.md at 0da603e. Edit the repository file, not the wiki.
+> Generated from docs/key-approval-apply.md at 6491809. Edit the repository file, not the wiki.
 
 # Set up model approval with a hardware key
 
@@ -147,7 +147,7 @@ denial message before approving. Software keys are refused.
 
 A Qt display error followed by `incorrect passphrase supplied` can result when piped signing input makes OpenSSH select askpass despite a controlling terminal. SAFO now forces terminal prompting with `SSH_ASKPASS_REQUIRE=never` and removes `SSH_ASKPASS` in that case.
 
-The signing key is selected in order: `--key`, `SAFO_APPROVAL_KEY`, then `hooks.approval_key_file`. The `safo approve --list` command needs no key.
+The signing key is selected in order: `--key`, `SAFO_APPROVAL_KEY`, then `hooks.approval_key_file`. The `safo approve --list` command needs no key. With none of them set, `safo approve CHALLENGE_ID` tries each enrolled, unrevoked key that has a local handle until one signs (see docs/key-approval.md).
 
 ## Add another key
 
