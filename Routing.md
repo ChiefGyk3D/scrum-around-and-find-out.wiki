@@ -1,4 +1,4 @@
-> Generated from docs/routing.md at f37b772. Edit the repository file, not the wiki.
+> Generated from docs/routing.md at 5b9a01b. Edit the repository file, not the wiki.
 
 # Routing
 
@@ -338,6 +338,8 @@ Only Codex wrapper agents may declare `cyber_argv`; the declaration must contain
 - Settled judgment-model rule: Opus and Fable each require the maintainer's OK per use; Fable is about twice Opus per token and Opus about twice Sonnet per token in the 2026-11-25 price report, while what either adds over Sonnet is not measured.
 
 ## Routing table
+
+Use `class: live-host` only for work that needs network access, a live host, or a real install. Keep ordinary code work in its usual class. `live-host` routes to Claude (C) in every pace mode and never reaches the cyber tier.
 
 Screening evidence below is from five briefs per cell. The pace column is a manual lead policy, not an enforced route: `safo route` does not read Claude pace and evaluates only the `agents.yaml` thresholds, so the lead applies this column. It says what changes when Claude weekly pace (used percent divided by elapsed percent) is 0.9x or higher; the lead leans further above 1.0x. Codex uses the Pro plan's weekly quota only; OpenAI prices and quota use were not measured.
 

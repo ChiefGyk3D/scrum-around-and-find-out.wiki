@@ -1,4 +1,4 @@
-> Generated from docs/pace.md at f37b772. Edit the repository file, not the wiki.
+> Generated from docs/pace.md at 5b9a01b. Edit the repository file, not the wiki.
 
 # safo-pace
 
@@ -67,6 +67,8 @@ script. For example, specified implementer work and second reviews go to `C` in 
 mechanical work moves to the local model in `hard` and to Codex in `lockdown`; design judgment stays on `C`; a merge
 or CI wait is always a script. Security review is decided before the mode is looked at: it goes to the security tier in
 every mode, and no pace can move it. An `unknown` mode routes like `lean`.
+
+Use `class: live-host` only for work that needs network access, a live host, or a real install. Keep ordinary code work in its usual class. `live-host` routes to Claude (C) in every pace mode and never reaches the cyber tier.
 
 ## Exit codes and failure
 
