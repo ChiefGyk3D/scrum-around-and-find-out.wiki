@@ -1,4 +1,4 @@
-> Generated from docs/guard-fix-gate.md at f6d3990. Edit the repository file, not the wiki.
+> Generated from docs/guard-fix-gate.md at d33d7c0. Edit the repository file, not the wiki.
 
 # Guard-fix gate (#1019)
 

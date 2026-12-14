@@ -1,4 +1,4 @@
-> Generated from docs/heavy-offload.md at f6d3990. Edit the repository file, not the wiki.
+> Generated from docs/heavy-offload.md at d33d7c0. Edit the repository file, not the wiki.
 
 # Heavy-work offload: `safo-suite`
 
