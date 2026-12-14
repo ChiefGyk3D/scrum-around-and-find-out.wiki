@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 5b9a01b. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 1309263. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -55,6 +55,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [safo-shared-venv](Shared-venv): one read-only, hash-locked venv per lockfile shared by every agent, built once under a lock, with its trust boundary.
 - [safo-codex-run repository checks](Codex-run): what the wrapper checks in a worktree before codex starts, and the residual risk it does not close.
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
+- [Dispatch guard exemptions](Exemptions): owner-signed exemptions for known guard false positives, one rule and scope each, 30 days at most.
 - [Sprint plan](Sprint-plan): plan sprint work with board metadata.
 - [Protection audit](Protection-audit): `safo protection --all` audits every board repository's default branch against the standard.
 - [Branch-protection baseline](Branch-protection-baseline): the standard (CI green, strict, conversation resolution), the BASIC gate, secret scanning, and the owner-run rollout plan.

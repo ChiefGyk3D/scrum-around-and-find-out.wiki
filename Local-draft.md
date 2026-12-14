@@ -1,4 +1,4 @@
-> Generated from docs/local-draft.md at 5b9a01b. Edit the repository file, not the wiki.
+> Generated from docs/local-draft.md at 1309263. Edit the repository file, not the wiki.
 
 # Local-first drafts and digests (`safo-draft`)
 
