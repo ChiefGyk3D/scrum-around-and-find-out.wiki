@@ -1,4 +1,4 @@
-> Generated from docs/pace.md at f9f0525. Edit the repository file, not the wiki.
+> Generated from docs/pace.md at aaf6837. Edit the repository file, not the wiki.
 
 # safo-pace
 

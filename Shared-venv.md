@@ -1,4 +1,4 @@
-> Generated from docs/shared-venv.md at f9f0525. Edit the repository file, not the wiki.
+> Generated from docs/shared-venv.md at aaf6837. Edit the repository file, not the wiki.
 
 # Shared read-only venv (`safo-shared-venv`)
 
