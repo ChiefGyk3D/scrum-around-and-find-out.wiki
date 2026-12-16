@@ -31,6 +31,7 @@
 - [safo-pace](Pace)
 - [Pace guard](Pace-guard)
 - [Pace routing guard](Pace-route)
+- [safo-claude-run](Claude-run)
 - [safo-codex-run](Codex-run)
 - [Activity](Activity)
 - [Plugins](Plugins)
