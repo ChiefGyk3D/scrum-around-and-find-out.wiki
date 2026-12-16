@@ -1,4 +1,4 @@
-> Generated from docs/branch-protection-baseline.md at 7bedd65. Edit the repository file, not the wiki.
+> Generated from docs/branch-protection-baseline.md at 99f6610. Edit the repository file, not the wiki.
 
 # The branch-protection baseline and how to roll it out
 

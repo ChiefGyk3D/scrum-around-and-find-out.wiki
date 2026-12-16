@@ -1,4 +1,4 @@
-> Generated from docs/approval-broker-skeleton.md at 7bedd65. Edit the repository file, not the wiki.
+> Generated from docs/approval-broker-skeleton.md at 99f6610. Edit the repository file, not the wiki.
 
 # Approval broker skeleton
 
