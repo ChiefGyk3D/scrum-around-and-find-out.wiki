@@ -29,6 +29,7 @@
 - [Agent profiles](Profiles)
 - [Spend report](Spend-report)
 - [safo-pace](Pace)
+- [Multi-pool pace](Multipool-pace)
 - [Pace guard](Pace-guard)
 - [Pace routing guard](Pace-route)
 - [safo-claude-run](Claude-run)

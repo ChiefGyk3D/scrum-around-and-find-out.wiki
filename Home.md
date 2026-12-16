@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 99f6610. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 1a69d33. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -16,6 +16,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Spend report](Spend-report): `safo spend`, the weekly weighted token-spend report and stored baseline every token-savings change is measured by.
 - [Port ledger](Port-ledger): one row per SAFO item with its port decision for the portable edition: ported, port as configurable, deferred (with its blocking issue), proposed, or not ported and why.
 - [safo-pace](Pace): `safo-pace`, the weekly pace routing mode, its thresholds and what each mode does to routing.
+- [Multi-pool pace](Multipool-pace): provider-qualified usage readers (Claude, Codex, Antigravity), unified class markers, and 5h/weekly multi-pool balancing.
 - [Pace guard](Pace-guard): advisory dispatch warnings based on weekly pace.
 - [Pace routing guard](Pace-route): how weekly pace affects dispatch routing and guard checks.
 - [Digest](Digest): `safo-digest`, run an allow-listed command, save the full output privately and print a small capped digest.
