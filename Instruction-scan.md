@@ -1,4 +1,4 @@
-> Generated from docs/instruction-scan.md at 16c4e64. Edit the repository file, not the wiki.
+> Generated from docs/instruction-scan.md at 9b0736b. Edit the repository file, not the wiki.
 
 # Instruction file scan (`safo-instruction-scan`)
 

@@ -1,4 +1,4 @@
-> Generated from docs/protection-audit.md at 16c4e64. Edit the repository file, not the wiki.
+> Generated from docs/protection-audit.md at 9b0736b. Edit the repository file, not the wiki.
 
 # Branch-protection drift audit (`safo protection --all`)
 

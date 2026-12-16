@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 16c4e64. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 9b0736b. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -42,6 +42,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Gemini broker threat model](Gemini-broker-threat-model): assets, actors, ranked risks, mitigations and verifications for that design.
 - [The Action](Action): what it trusts from its caller: the trusted events, the bound revision the board file is read from, and what is and is not guaranteed.
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
+- [safo-agy-hook](Antigravity-hooks): the fail-closed Antigravity CLI hook shim and envelope adapter for SAFO guards.
 - [safo-rmguard](Rmguard): the Bash hook that blocks wildcard and parent deletes in shared dev directories.
 - [safo-idle-check](Idle-check): the Stop hook that blocks the end of a turn while workers are under the floor and ready work exists.
 - [Idle policy](Idle-policy): the `safo ready` source, idle rule, debounce and owner-controlled block rollout.

@@ -40,6 +40,7 @@
 **Hooks and guard**
 
 - [safo hooks](Hooks)
+- [safo-agy-hook](Antigravity-hooks)
 - [safo-rmguard](Rmguard)
 - [safo-idle-check](Idle-check)
 - [Idle policy](Idle-policy)
