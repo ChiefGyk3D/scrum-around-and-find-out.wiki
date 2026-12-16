@@ -1,4 +1,4 @@
-> Generated from docs/decode-guard-flow.md at 9432e6c. Edit the repository file, not the wiki.
+> Generated from docs/decode-guard-flow.md at c11a5ae. Edit the repository file, not the wiki.
 
 # Decode-to-execution guard: flow design
 

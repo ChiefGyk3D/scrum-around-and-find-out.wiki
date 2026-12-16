@@ -1,4 +1,4 @@
-> Generated from docs/gemini-broker.md at 9432e6c. Edit the repository file, not the wiki.
+> Generated from docs/gemini-broker.md at c11a5ae. Edit the repository file, not the wiki.
 
 # Gemini broker: design for the paid path
 
