@@ -1,4 +1,4 @@
-> Generated from docs/spend-report.md at d376505. Edit the repository file, not the wiki.
+> Generated from docs/spend-report.md at 16c4e64. Edit the repository file, not the wiki.
 
 # Spend report
 

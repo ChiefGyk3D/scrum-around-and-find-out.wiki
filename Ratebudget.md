@@ -1,4 +1,4 @@
-> Generated from docs/ratebudget.md at d376505. Edit the repository file, not the wiki.
+> Generated from docs/ratebudget.md at 16c4e64. Edit the repository file, not the wiki.
 
 # The shared GitHub API budget (`ghw`, `safo-ratebudget`)
 
