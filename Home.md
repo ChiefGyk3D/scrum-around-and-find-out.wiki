@@ -1,4 +1,4 @@
-> Generated from docs/home.md at aaf6837. Edit the repository file, not the wiki.
+> Generated from docs/home.md at d376505. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -80,6 +80,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Heavy-work offload](Heavy-offload): `safo-suite`, run a heavy command for a worktree on a configured target (the runner today, a pool later), optional, with one explicit local fallback.
 - [Pre-clone check](Precheck): a git-bouncer wrapper that clones only the commit it attested and refuses on anything but a clean pass, off by default.
 - [Shared GitHub API budget and card edits](Ratebudget): `ghw`, `safo-ratebudget` and `safo-card`: one budget view for every session, one REST call per card edit.
+- [Write surface](Write-surface): `safo write-surface` lists the client write tools SAFO can read as one path, old, new shape and the ones reported unsupported.
 - [safo-cards](Cards): sets Kind, Epic and Effort (with Area and Priority defaults) on cards from a table at issue creation, REST only, read back after every write.
 - [Kind for open cards and a reconcile write cap](Board-kind): `safo kind` writes Kind from rules and an approved map; `reconcile --max-writes` stops cleanly.
 - [The idea gate and cross-project line](File): `safo-file` matches an idea against the tracked repos, `gh repo list` and memory, requires one answer, and counts cross-project issues.
