@@ -1,4 +1,4 @@
-> Generated from docs/pace-route.md at 1a69d33. Edit the repository file, not the wiki.
+> Generated from docs/pace-route.md at b0f9494. Edit the repository file, not the wiki.
 
 # Pace route markers
 
