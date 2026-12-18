@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 1b5e81c. Edit the repository file, not the wiki.
+> Generated from docs/home.md at dde0130. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -44,6 +44,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [The Action](Action): what it trusts from its caller: the trusted events, the bound revision the board file is read from, and what is and is not guaranteed.
 - [safo hooks](Hooks): how Claude Code is made to hold the lead to `agents.yaml`, and what the guard cannot prove.
 - [safo-agy-hook](Antigravity-hooks): the fail-closed Antigravity CLI hook shim and envelope adapter for SAFO guards.
+- [safo-review-gate](Review-gate) checks local Daybreak receipts before a pull request opens.
 - [safo-rmguard](Rmguard): the Bash hook that blocks wildcard and parent deletes in shared dev directories.
 - [safo-pool-guard](Pool-guard): the PreToolUse hook that denies a worker launch aimed at a pool clearly hotter than a cooler worker pool.
 - [safo-idle-check](Idle-check): the Stop hook that blocks the end of a turn while workers are under the floor and ready work exists.

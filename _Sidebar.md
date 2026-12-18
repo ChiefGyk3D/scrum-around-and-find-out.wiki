@@ -44,6 +44,7 @@
 
 - [safo hooks](Hooks)
 - [safo-agy-hook](Antigravity-hooks)
+- [safo-review-gate](Review-gate)
 - [safo-rmguard](Rmguard)
 - [safo-pool-guard](Pool-guard)
 - [safo-idle-check](Idle-check)
