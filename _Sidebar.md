@@ -100,6 +100,7 @@
 - [Model output validation](Model-output-validation)
 - [Untrusted-data canaries](Untrusted-data-canaries)
 - [Agent sandbox policy](Agent-sandbox-policy)
+- [Audit chain](Audit-chain)
 - [Security findings](Security-findings)
 - [Privacy check](Privacy)
 - [Brief scan](Brief-scan)

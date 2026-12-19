@@ -1,4 +1,4 @@
-> Generated from docs/home.md at ca758e4. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 48e8780. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -14,6 +14,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Agent profiles](Profiles): how to brief each agent, with every claim tied to a pointer at a measurement (the loader, the evidence check and the rendering into `examples/harness/` are built).
 - [Usage, routing and outcomes](Usage): measure what each agent has left, get a recommendation, and keep a log of how it went.
 - [Spend report](Spend-report): `safo spend`, the weekly weighted token-spend report and stored baseline every token-savings change is measured by.
+- [Audit chain](Audit-chain) shows how to record events, verify a checkpoint and export verified records.
 - [Port ledger](Port-ledger): one row per SAFO item with its port decision for the portable edition: ported, port as configurable, deferred (with its blocking issue), proposed, or not ported and why.
 - [safo-pace](Pace): `safo-pace`, the weekly pace routing mode, its thresholds and what each mode does to routing.
 - [Multi-pool pace](Multipool-pace): provider-qualified usage readers (Claude, Codex, Antigravity), unified class markers, and 5h/weekly multi-pool balancing.
