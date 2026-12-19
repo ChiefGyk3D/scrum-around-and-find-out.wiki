@@ -1,4 +1,4 @@
-> Generated from docs/codex-run.md at dde0130. Edit the repository file, not the wiki.
+> Generated from docs/codex-run.md at 2df9ada. Edit the repository file, not the wiki.
 
 # safo-codex-run: repository checks
 
