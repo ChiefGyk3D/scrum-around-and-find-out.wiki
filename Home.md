@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 2df9ada. Edit the repository file, not the wiki.
+> Generated from docs/home.md at a364753. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -72,6 +72,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Where unfixed security findings live](Security-findings): a safe summary in public, the detail in a local ignored path or a draft advisory.
 - [Handoff](Handoff): how work moves from a card to a merged pull request without losing the thread.
 - [The review loop](Review-loop): the implement, review, fix and adversarial cycle, with what the build showed.
+- [Multi-framework review](Multi-framework-review)
 - [Claude Code plugins](Plugins): set up the Codex and Ollama plugins, and where each one fits.
 - [Prerequisites](Prerequisites): the tools, plugins, packs and accounts SAFO leans on, with verified minimum versions, and `safo doctor` to check them.
 - [Local LLM](Local-llm): what a local model is good and bad at, and the guard that keeps it from evicting a resident model.
