@@ -1,4 +1,4 @@
-> Generated from docs/review-loop.md at a364753. Edit the repository file, not the wiki.
+> Generated from docs/review-loop.md at ca758e4. Edit the repository file, not the wiki.
 
 # The review loop
 

@@ -1,4 +1,4 @@
-> Generated from docs/agy-run.md at a364753. Edit the repository file, not the wiki.
+> Generated from docs/agy-run.md at ca758e4. Edit the repository file, not the wiki.
 
 # safo-agy-run
 
