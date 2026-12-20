@@ -1,4 +1,4 @@
-> Generated from docs/digest.md at 7ef889a. Edit the repository file, not the wiki.
+> Generated from docs/digest.md at 5b705e4. Edit the repository file, not the wiki.
 
 # safo-digest: run a command, keep the full output out of the lead's context
 
