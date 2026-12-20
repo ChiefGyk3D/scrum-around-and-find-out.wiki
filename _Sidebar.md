@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Why](Why)
+- [Design principles](Design-principles)
 - [Journey](Journey)
 - [Roles](Roles)
 - [Adoption](Adoption)

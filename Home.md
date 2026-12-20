@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 7e13f9f. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 7ef889a. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -8,6 +8,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 ## Read in this order
 
 - [Journey](Journey): a worked path from an issue to a merge.
+- [Design principles](Design-principles): confidentiality, integrity and availability guide every change.
 - [Why](Why): the problem, and the idea that the board is the one place work is visible.
 - [Roles](Roles) and [Routing](Routing): who does what, and which agent a task goes to (routing is generated from `agents.yaml`).
 - [Personas](Personas): the four roles (implementer, reviewer, adversarial reviewer, transcriber) and six packs defined in the Department of Internal Arguments, how SAFO relates to them, and how to install and update them.

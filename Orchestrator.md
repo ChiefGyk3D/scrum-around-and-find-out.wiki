@@ -1,4 +1,4 @@
-> Generated from docs/orchestrator.md at 7e13f9f. Edit the repository file, not the wiki.
+> Generated from docs/orchestrator.md at 7ef889a. Edit the repository file, not the wiki.
 
 # The orchestrator: the lead never waits
 
@@ -66,6 +66,10 @@ answer. Copy the template, fill in the angle-bracket parts, and send it with `mo
 ```
 issue: <owner/repo#N>
 local-llm: n/a - waiting on and reading a run; code and shell, no text drafting
+confidentiality: <how reading and quoting logs affects who can see the data>
+integrity: <how you will verify the report against the exact run or commit>
+availability: <how polling affects API limits and other work>
+hardening: <level chosen, tradeoff and why it fits the risk>
 prior-art: grep -ril <vendor> <notes dir> <sibling repos' docs>, every hit read in full: <what you found, or "n/a - no vendor involved">
 findings: any unfixed security finding stays out of public issues and synced trees (see security-findings.md)
 
