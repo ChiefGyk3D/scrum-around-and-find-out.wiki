@@ -104,6 +104,7 @@
 - [Untrusted model paths](Untrusted-model-paths)
 - [Model output validation](Model-output-validation)
 - [Untrusted-data canaries](Untrusted-data-canaries)
+- [MCP confinement](Mcp-confinement)
 - [Agent sandbox policy](Agent-sandbox-policy)
 - [System policy](System-policy)
 - [Audit chain](Audit-chain)

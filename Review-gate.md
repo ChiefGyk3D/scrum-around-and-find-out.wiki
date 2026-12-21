@@ -1,4 +1,4 @@
-> Generated from docs/review-gate.md at ed59a94. Edit the repository file, not the wiki.
+> Generated from docs/review-gate.md at e5774c2. Edit the repository file, not the wiki.
 
 # Review gate
 

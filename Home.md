@@ -1,4 +1,4 @@
-> Generated from docs/home.md at ed59a94. Edit the repository file, not the wiki.
+> Generated from docs/home.md at e5774c2. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -33,6 +33,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Untrusted model paths](Untrusted-model-paths): every path that sends text to a model, with its inputs, outputs, privileges, guards and open gaps.
 - [Model output validation](Model-output-validation): the shared fail-closed rules applied before model text is parsed or displayed.
 - [Agent sandbox policy](Agent-sandbox-policy): sandbox mode, network, secrets and external-write rules per agent role.
+- [MCP confinement](Mcp-confinement) shows how to launch an offline MCP server with a dedicated data directory.
 - [System policy](System-policy) explains how to check which policy file takes precedence and when SAFO refuses a lookup.
 - [Untrusted-data canaries](Untrusted-data-canaries): the data block, per-call canary and counts-only events log for text that reaches a model.
 - [Gemini](Gemini): the free-only provider for public material, and the approval gate on every paid call.
