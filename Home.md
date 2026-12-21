@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 6724273. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 0da9c81. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -67,6 +67,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Dispatch guard exemptions](Exemptions): owner-signed exemptions for known guard false positives, one rule and scope each, 30 days at most.
 - [Sprint plan](Sprint-plan): plan sprint work with board metadata.
 - [Protection audit](Protection-audit): `safo protection --all` audits every board repository's default branch against the standard.
+- [Git on an untrusted checkout](Git-hardening): how the safegit module runs git on a fork head or agent worktree without starting anything the repository names.
 - [Branch-protection baseline](Branch-protection-baseline): the standard (CI green, strict, conversation resolution), the BASIC gate, secret scanning, and the owner-run rollout plan.
 - [Look before instructing](Look-before-instructing): prior art, then the vendor's docs page, then the live system; never a click path from memory.
 - [Done means verified](Done-means-verified): "done" needs an observation this turn through the user's path, plus the destructive-step checklist.

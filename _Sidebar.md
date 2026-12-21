@@ -109,6 +109,7 @@
 - [Brief scan](Brief-scan)
 - [Instruction scan](Instruction-scan)
 - [Pre-clone check](Precheck)
+- [Git on an untrusted checkout](Git-hardening)
 
 **Practice**
 
