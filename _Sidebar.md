@@ -53,6 +53,7 @@
 - [Idle policy](Idle-policy)
 - [Guard exemptions](Exemptions)
 - [Key approval](Key-approval)
+- [Key approval UX](Key-approval-ux)
 - [Key approval rollout](Key-approval-apply)
 - [Key management](Wiki-key-management)
 - [Key approval recovery](Key-approval-recovery)

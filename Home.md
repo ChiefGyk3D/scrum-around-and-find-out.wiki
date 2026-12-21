@@ -1,4 +1,4 @@
-> Generated from docs/home.md at bbfb351. Edit the repository file, not the wiki.
+> Generated from docs/home.md at ed59a94. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -64,6 +64,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [safo-claude-run](Claude-run): client-neutral headless Claude Code (`claude -p`) worker runner with fixed classes, brief and pace checks, worktree checks, allowlisted env, and ledger.
 - [safo-codex-run repository checks](Codex-run): what the wrapper checks in a worktree before codex starts, and the residual risk it does not close.
 - [safo-agy-run](Agy-run): headless Antigravity workers on the Gemini and 3P Sonnet quota pools, for any lead, with fixed classes and the same checks as codex-run.
+- [Key approval UX](Key-approval-ux): `safo-key-ux`, single-step YubiKey approval UX with firmware 5.8 CTAP 2.3 preference and `<5.8` FIDO2 fallback.
 - [Podman isolation](Podman-isolation): `safo-podman-check` and Tier-2 rootless Podman worker isolation for untrusted and high-risk runs.
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
 - [Dispatch guard exemptions](Exemptions): owner-signed exemptions for known guard false positives, one rule and scope each, 30 days at most.
