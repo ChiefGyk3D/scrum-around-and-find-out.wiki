@@ -1,4 +1,4 @@
-> Generated from docs/key-approval-apply.md at 5b705e4. Edit the repository file, not the wiki.
+> Generated from docs/key-approval-apply.md at e6b5310. Edit the repository file, not the wiki.
 
 # Set up model approval with a hardware key
 
