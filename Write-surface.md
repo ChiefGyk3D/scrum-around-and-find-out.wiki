@@ -1,4 +1,4 @@
-> Generated from docs/write-surface.md at be47505. Edit the repository file, not the wiki.
+> Generated from docs/write-surface.md at 356fbaa. Edit the repository file, not the wiki.
 
 # Write surface
 
