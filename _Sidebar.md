@@ -36,6 +36,7 @@
 - [safo-claude-run](Claude-run)
 - [safo-codex-run](Codex-run)
 - [safo-agy-run](Agy-run)
+- [Podman isolation](Podman-isolation)
 - [Activity](Activity)
 - [Plugins](Plugins)
 - [The orchestrator](Orchestrator)
