@@ -1,4 +1,4 @@
-> Generated from docs/look-before-instructing.md at 1a27c90. Edit the repository file, not the wiki.
+> Generated from docs/look-before-instructing.md at 527fdc4. Edit the repository file, not the wiki.
 
 # Look before instructing
 

@@ -1,4 +1,4 @@
-> Generated from docs/git-hardening.md at 1a27c90. Edit the repository file, not the wiki.
+> Generated from docs/git-hardening.md at 527fdc4. Edit the repository file, not the wiki.
 
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Running git on a checkout you do not trust (the safegit module)
