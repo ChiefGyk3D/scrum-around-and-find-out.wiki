@@ -1,4 +1,4 @@
-> Generated from docs/antigravity-hooks.md at 91abdc3. Edit the repository file, not the wiki.
+> Generated from docs/antigravity-hooks.md at be47505. Edit the repository file, not the wiki.
 
 # safo-agy-hook: fail-closed Antigravity CLI hook shim
 
@@ -39,6 +39,8 @@ The shim supplies Claude-compatible identity fields to guards such as `lead-role
 - If either ID is absent or invalid, or both IDs match, the shim omits both fields for these other roles. This keeps lead restrictions active.
 
 ## Payload translation
+
+For `safo-pool-guard`, the pre-tool shim appends `--host-client antigravity-cli` after validating the guard command. It forwards validated `swarm` dispatches, model switches, and `run_workflow` calls with their native arguments. It also passes through `extra_models` on `invoke_subagent` for the pool check.
 
 - `PreToolUse` + allowlisted `read_only` tools -> allowed immediately (`{"decision": "allow"}`, exit `0`) without spawning the inner guard.
 - `PreToolUse` + `unknown` (unmapped) tools -> denied fail-closed immediately (`{"decision": "deny", "reason": "safo-agy-hook fail-closed: unmapped tool"}`, exit `0`).
@@ -133,7 +135,7 @@ safo-agy-hook --generate-config --tools-dir /path/to/tools --include-review-gate
         ]
       },
       {
-        "matcher": "invoke_subagent|run_command",
+        "matcher": "invoke_subagent|swarm|run_workflow|run_command",
         "hooks": [
           {
             "type": "command",

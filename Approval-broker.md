@@ -1,4 +1,4 @@
-> Generated from docs/approval-broker.md at 91abdc3. Edit the repository file, not the wiki.
+> Generated from docs/approval-broker.md at be47505. Edit the repository file, not the wiki.
 
 # Approval broker
 
