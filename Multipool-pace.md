@@ -1,4 +1,4 @@
-> Generated from docs/multipool-pace.md at e6b5310. Edit the repository file, not the wiki.
+> Generated from docs/multipool-pace.md at 4d7242f. Edit the repository file, not the wiki.
 
 # Multi-pool pace and usage sources
 

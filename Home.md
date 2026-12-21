@@ -1,4 +1,4 @@
-> Generated from docs/home.md at e6b5310. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 4d7242f. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -78,6 +78,7 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [Multi-framework review](Multi-framework-review)
 - [Claude Code plugins](Plugins): set up the Codex and Ollama plugins, and where each one fits.
 - [Prerequisites](Prerequisites): the tools, plugins, packs and accounts SAFO leans on, with verified minimum versions, and `safo doctor` to check them.
+- [Local memory](Mem) covers storing, finding and checking notes by trust zone with `safo-mem`.
 - [Local LLM](Local-llm): what a local model is good and bad at, and the guard that keeps it from evicting a resident model.
 - [Local drafts](Local-draft): `safo-draft`, local-first drafts of issues, pull requests and comments, checked in code before filing, and short digests of CI logs and board drift.
 - [Coding model benchmark design](Model-benchmark): a proposed coding model evaluation and task inventory.
