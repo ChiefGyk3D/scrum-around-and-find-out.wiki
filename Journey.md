@@ -1,4 +1,4 @@
-> Generated from docs/journey.md at e5774c2. Edit the repository file, not the wiki.
+> Generated from docs/journey.md at d17f21e. Edit the repository file, not the wiki.
 
 # A journey from issue to merge
 
