@@ -1,4 +1,4 @@
-> Generated from docs/multi-framework-review.md at e1f6118. Edit the repository file, not the wiki.
+> Generated from docs/multi-framework-review.md at 765d930. Edit the repository file, not the wiki.
 
 # Multi-framework review
 

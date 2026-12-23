@@ -1,4 +1,4 @@
-> Generated from docs/home.md at e1f6118. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 765d930. Edit the repository file, not the wiki.
 
 # Scrum Around and Find Out
 
@@ -67,6 +67,8 @@ small team of AI agents (Claude, Codex, Copilot) under one human maintainer, wit
 - [safo-agy-run](Agy-run): headless Antigravity workers on the Gemini and 3P Sonnet quota pools, for any lead, with fixed classes and the same checks as codex-run.
 - [Key approval UX](Key-approval-ux): `safo-key-ux`, single-step YubiKey approval UX with firmware 5.8 CTAP 2.3 preference and `<5.8` FIDO2 fallback.
 - [Podman isolation](Podman-isolation): `safo-podman-check` and Tier-2 rootless Podman worker isolation for untrusted and high-risk runs.
+- [Tier-2 Podman worker isolation threat model](Podman-threat-model): living OWASP Threat Dragon v2 threat model (`P01`-`P14`) with CIA, STRIDE, MITRE ATT&CK, and MITRE ATLAS traceability.
+- [Tier-2 Podman Stage 2 architecture](Podman-stage2-architecture): implementation specification for Phases 2B-2D (hardened OCI image, host auth/egress broker, opt-in runner wiring, and rollback contract).
 - [The orchestrator](Orchestrator): the lead is a project manager and never waits; the 2026-10-25 incident and the monitor-agent brief.
 - [Dispatch guard exemptions](Exemptions): owner-signed exemptions for known guard false positives, one rule and scope each, 30 days at most.
 - [Sprint plan](Sprint-plan): plan sprint work with board metadata.

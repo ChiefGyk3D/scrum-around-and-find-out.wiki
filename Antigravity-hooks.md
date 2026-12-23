@@ -1,4 +1,4 @@
-> Generated from docs/antigravity-hooks.md at e1f6118. Edit the repository file, not the wiki.
+> Generated from docs/antigravity-hooks.md at 765d930. Edit the repository file, not the wiki.
 
 # safo-agy-hook: fail-closed Antigravity CLI hook shim
 
