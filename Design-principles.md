@@ -1,4 +1,4 @@
-> Generated from docs/design-principles.md at 765d930. Edit the repository file, not the wiki.
+> Generated from docs/design-principles.md at 9f774b5. Edit the repository file, not the wiki.
 
 # Design principles
 

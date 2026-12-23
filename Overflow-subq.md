@@ -1,4 +1,4 @@
-> Generated from docs/overflow-subq.md at 765d930. Edit the repository file, not the wiki.
+> Generated from docs/overflow-subq.md at 9f774b5. Edit the repository file, not the wiki.
 
 # SubQ paid overflow (#1179)
 
