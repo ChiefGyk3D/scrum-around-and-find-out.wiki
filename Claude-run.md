@@ -1,4 +1,4 @@
-> Generated from docs/claude-run.md at d17f21e. Edit the repository file, not the wiki.
+> Generated from docs/claude-run.md at e1f6118. Edit the repository file, not the wiki.
 
 # safo-claude-run
 
