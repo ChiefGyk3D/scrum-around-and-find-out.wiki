@@ -1,4 +1,4 @@
-> Generated from docs/mem.md at 9f774b5. Edit the repository file, not the wiki.
+> Generated from docs/mem.md at b69e78d. Edit the repository file, not the wiki.
 
 # Local memory with safo-mem
 

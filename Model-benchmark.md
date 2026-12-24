@@ -1,4 +1,4 @@
-> Generated from docs/model-benchmark.md at 9f774b5. Edit the repository file, not the wiki.
+> Generated from docs/model-benchmark.md at b69e78d. Edit the repository file, not the wiki.
 
 # Coding model benchmark design
 
