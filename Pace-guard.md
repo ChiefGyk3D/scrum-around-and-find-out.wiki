@@ -1,4 +1,4 @@
-> Generated from docs/pace-guard.md at e3c9ddb. Edit the repository file, not the wiki.
+> Generated from docs/pace-guard.md at 853d914. Edit the repository file, not the wiki.
 
 # Pace guard (warning only)
 
