@@ -1,4 +1,4 @@
-> Generated from docs/key-approval-ux.md at b69e78d. Edit the repository file, not the wiki.
+> Generated from docs/key-approval-ux.md at e3c9ddb. Edit the repository file, not the wiki.
 
 # Key approval UX
 

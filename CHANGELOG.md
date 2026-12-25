@@ -1,4 +1,4 @@
-> Generated from docs/CHANGELOG.md at b69e78d. Edit the repository file, not the wiki.
+> Generated from docs/CHANGELOG.md at e3c9ddb. Edit the repository file, not the wiki.
 
 - Keep signing diagnostics streaming while satisfying the type checker (#975).
 - Guard streaming signing in approval tests against real key paths.
