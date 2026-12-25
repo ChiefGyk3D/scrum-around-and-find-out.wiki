@@ -1,4 +1,4 @@
-> Generated from docs/podman-stage2-architecture.md at 853d914. Edit the repository file, not the wiki.
+> Generated from docs/podman-stage2-architecture.md at 0fc86d4. Edit the repository file, not the wiki.
 
 # Tier-2 Podman Stage 2 architecture specification
 
